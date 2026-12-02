@@ -2057,3 +2057,4 @@ date,id,aircraft,aircraft_crossing,ships,official_ships,balloons,format,parse_ok
 2026-11-29,88367,0,0,9,4,0,current,True
 2026-11-30,88369,3,2,7,3,0,current,True
 2026-12-01,88384,6,4,7,1,0,current,True
+2026-12-02,88388,7,6,8,1,0,current,True
