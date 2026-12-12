@@ -1,5 +1,54 @@
 [
  {
+  "title": "華為營收將破5兆　昇騰未來5年有望成長10倍",
+  "link": "https://www.cna.com.tw/news/acn/202612120109.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T15:48:51+08:00"
+ },
+ {
+  "title": "中國加入世貿組織25週年　各方評價不一",
+  "link": "https://www.cna.com.tw/news/acn/202612120105.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T15:27:43+08:00"
+ },
+ {
+  "title": "梁傑財兒子、前妻、胞姐10日晚飛抵紐約　葬禮預定18日舉行",
+  "link": "https://www.cna.com.tw/news/acn/202612120101.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T15:15:34+08:00"
+ },
+ {
+  "title": "歐盟中國商會：歐盟營商環境綜合評分連7年下降",
+  "link": "https://www.cna.com.tw/news/acn/202612120100.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T15:15:32+08:00"
+ },
+ {
+  "title": "王毅會晤英國安顧問鮑爾　強調增進政治互信",
+  "link": "https://www.cna.com.tw/news/acn/202612120074.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T12:40:32+08:00"
+ },
+ {
+  "title": "梁傑財紐約遇害案　中國網友遷怒谷愛凌表態不足",
+  "link": "https://www.cna.com.tw/news/acn/202612120040.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T11:03:19+08:00"
+ },
+ {
+  "title": "廈門翔安國際機場　2027年1月21日起營運",
+  "link": "https://www.cna.com.tw/news/acn/202612120032.aspx",
+  "source": "中央社",
+  "time": "2026-12-12T10:28:01+08:00"
+ },
+ {
+  "title": "以軍擬建獨立導彈部隊 兩地將舉行大軍演 - 新唐人電視台",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pZVNBdXhsVDVHVlYtNGZWVEUwSVhZa2EtY1FpcEMyVG1DVm90MFVCajNCOGRidE93QUNuM2xSa1ZzZHJJenJCNmNtbVVweVppZm1rNWZtdmpvbWlWQm84U9IBZkFVX3lxTE5LenNwcHVDZTFUdUdGbHp5TzctZWpmeV93VjBXUHVkZFRsS1dBdFc0TFU4cDNsT2ljcWdnMWp3TDhyS09HRzdzR3I2aFd6TnhESVhqSndINHlHek02WUdYNTFJbDQ3UQ?oc=5",
+  "source": "新唐人電視台",
+  "time": "2026-12-11T23:53:43+08:00",
+  "keyword": "軍演"
+ },
+ {
   "title": "歐盟通過對俄新一輪制裁 鎖定能源金融與運動員 - 民視新聞網",
   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GS3Q3RHdFZ0tLUGswckF3ci1KdzRTWE5CYUN1TGpSMWxBai05Ti1WbWNPQ084WUVjTTBtZmNIMTNpT3ZSd2tGcVMzbzloejFFaWNQYUhCaFZtYzljQkNhNQ?oc=5",
   "source": "民視新聞網",
@@ -7,25 +56,11 @@
   "keyword": "制裁"
  },
  {
-  "title": "警告！中國將採取反制措施！ - 鉅亨號",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45SHV3eTBQd21JQWFxdXNqdDh1bDVOTnVianpBTjI2b1VMV1JGVVdSVGxaVExUVG1mZmxYbzVrcGk5MG1JRUhEMg?oc=5",
-  "source": "鉅亨號",
-  "time": "2026-12-11T23:42:00+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "傳美加大施壓促古巴政權轉移 提議高層流亡土耳其 | 民視新聞網 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRFVxV1R0OS1uVjEyVW9JUFVKUjhvZDA1aXJEMGU3NHk2MWZ3NFlQVDBucm4xYjlyRjN3Q1NfcG5WRGg3aGJRQnZ5RFM5NXRjbHc3TEV3?oc=5",
-  "source": "LINE TODAY",
-  "time": "2026-12-11T23:29:46+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "日本五年防衛預算增至66.3萬億日圓 - metrohk.com.hk",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMk9mTTJMZkpiMV8tdjNsTTFkOG9mcGNVcFpSNU9KS3BLeV9DUGhaTG9YYmNYZ0syeEdkeDUyZ19zWUxyTTRFaVUzTno5S1luWHM5bHF2RHNUa2F4M2RFbW5OMHhqVUNNLWF5Z0hNWklLdVEtdlU3VjhYcTFLcldXaGVUaW8xYXNkc0V6YUMxazdYZUh4WHpoQzBYMzlESTBQeDFHQTl1Q1dVcWNYUEZSaHllVVZDTE05ekplMVJfTFJiQUplUFJjVS1yR0ZKdWtJcF9WckV0S09wN2VrV3E0MjFOOXFSeUhsVVJocjFoa09MYWJ4d3VYcElxYkhvdlItZEszbVhwbWtocWs?oc=5",
-  "source": "metrohk.com.hk",
-  "time": "2026-12-11T23:23:34+08:00",
-  "keyword": "制裁"
+  "title": "狠毆梁傑財致死！13歲犯嫌在拘留所首度發聲 - Yahoo新聞",
+  "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdmlJMWl1MklHSUZkN3ZLSjE2dEFVck4xcWpKZEJtOGtTMlU2RjFwSHNrWFJPTVdITU5zbHNmMmZaaHdBSjhGa3E3dExfRmFmemczSHRmczltUENOOTNiU3ZSS0JadkdIUXphVXVEME96Vk9CYkg2NmJ5aWdmLXZWamM2TEJNQk1fazEtSlJDZG5WOVlDMzRvV3E1UG5oa2FFb0wzYlVXcjExaDVucE9NRV9QWEtvZEZySkFuRWVZVUFkTWttQ3h0ODZCVDdSSmhJNUNMUU5HNDNRa3IwdUQzZVVnbGJvTng2eXN5Mk52VS1wdlFtcjI2LWNYZGxzdV9MdU9ySFN5R3V1Rkx3cWVXeUNpUXdNa1U5Q1JWMXZzQVRQR1p4b2JwYTBGVmdCWGc?oc=5",
+  "source": "Yahoo新聞",
+  "time": "2026-12-11T23:13:25+08:00",
+  "keyword": "圍台"
  },
  {
   "title": "川習4會前　中美舉行國防部工作會晤",
@@ -40,18 +75,18 @@
   "time": "2026-12-11T23:00:34+08:00"
  },
  {
-  "title": "韓智庫：中國海警隔離 台積電2到4週停擺 - 蕃新聞",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83MjIyWjdTTktjX1FhZldEZElvUjE4M3RFR2dXSFRicThDMHpDSC1tWjJlUUgtcHI0bUNPdl94VTVFSVVab2tPQ2NTSXpfdXJiRWc?oc=5",
-  "source": "蕃新聞",
+  "title": "韓智庫：中國海警隔離 台積電2到4週停擺 - 短新聞SHOTNEWS",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LT01Ia25EZkwwSXBkbUtQMS1WbmdudE5KclItTDV6RU9udVhIdnliRkNuY2hhaWpOelRySk9VRTV3eFY4SkxkSVF3V2UtZVY4aElLWA?oc=5",
+  "source": "短新聞SHOTNEWS",
   "time": "2026-12-11T23:00:00+08:00",
-  "keyword": "封鎖"
+  "keyword": "共機"
  },
  {
-  "title": "法國國民議會否決兩項不信任動議 - metrohk.com.hk",
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONGxFNld5bUpud3YzaHB5dTZ6d1ZKRGZOdWVmb3pJMzk0OVVmZDNncDlCOFFKZGRTNUFDVk9VdzU2X0pyNEhGMGpES1BVbkNtNEtQeXdRcjZianhKTVpvMHpIbmEwNGttZ1JhdDM1TmRHOXItUU1UcExna1FLZ0pOd0MwWkRnRnVpWGVkdkh1VUFYTFhRdG55dmdTUWJONkJIWjJfbEMyZ0dzcHhNMUo1bTl2Q0pKeVZwRjJGQlM3bDJOZ1BZMkl1MVJnQWk4WnROY3hEbnFBUVE2cGM3U2tBV2FUV0pBSmtxdWZhRENkS1ZjcVFtLV9IbVd4NTdfN0t4WkF5RkQ5OTk4bWdXcHllMEd3?oc=5",
-  "source": "metrohk.com.hk",
-  "time": "2026-12-11T22:55:05+08:00",
-  "keyword": "制裁"
+  "title": "討論牆 | 美軍海上封鎖重創德黑蘭 伊朗痛失350億美元石油收入 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LSkhRdlBYRExCUlFwNjh4d1d0OURya2pPallkV0NyVmxod0dtNnZYVEpfQ0xEUE5CYWU2cklhYWVmaWFkeXhhTDl5d3N5TlNjdnFfYy0yT3RHdVFwcnBpZnplOHY?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T22:52:38+08:00",
+  "keyword": "封鎖"
  },
  {
   "title": "芥菜種會新春圍爐串聯全台 邀五千人共餐陪伴脆弱家庭 - 台灣教會公報新聞網",
@@ -61,18 +96,18 @@
   "keyword": "圍台"
  },
  {
-  "title": "俄軍無人機導入AI自動鎖敵 專家憂辨識失誤恐增平民傷亡 | 民視新聞網 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XMnJjcUg0dnQzRWU4dXo5OVotV05ranVjRTdaMlVrWnJTdDhocE8wMkxBMmFJWTJBSEJOdXdZaWhRUlVoZHdGb1BwWkJpempGNWxKWmh3?oc=5",
-  "source": "LINE TODAY",
-  "time": "2026-12-11T22:49:29+08:00",
-  "keyword": "制裁"
+  "title": "Fidelity National Financial宣布401(k)計劃參與者進入交易封鎖期 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RMDlpQ05lOFkySGYzdzV0b2F1N1ppX3hUQmNwMUplNFJkSUxNUFYzd3BzSUZNN095T2thdTAxS0lSVGxkei1nOE9YS2pKT1pHV2UxVnF0dnJOSXJnSXlsbk1wNjRkdjFUM3hiNVBzdw?oc=5",
+  "source": "Investing.com 香港 - 股市報價& 財經新聞",
+  "time": "2026-12-11T22:32:21+08:00",
+  "keyword": "封鎖"
  },
  {
-  "title": "無人機測試場域提供申用，中央地方聯防管理 - 台灣新聞雲",
-  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JZlBTTVR1VmszT3hsQjJIY1JJU0VIRXNpR0Q5XzJ3RVZ3RzVtc1VtRXlVVjRkR1hiNUZIZ2VvX0pRUW5Vd01Z?oc=5",
-  "source": "台灣新聞雲",
-  "time": "2026-12-11T22:48:22+08:00",
-  "keyword": "共機"
+  "title": "討論牆 | 陸委會擬開罰吳克群 沈伯洋籲國人建立風險認知：統戰手法日新月異 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04YjhzWVhNaG42VXNkSlZfSHlZMjF4YzRRMFFtcHhGclNNRmtwWEFhWGU0UWJYYTdZU25TV1pDVWNCTGE3cGJGRWRBY2xneUdjYmlSSGFhdnBQaHl1MmhrVnBYM3E?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T22:28:59+08:00",
+  "keyword": "統戰"
  },
  {
   "title": "曾控中國AI公司搭便車　路透：OpenAI上海設子公司",
@@ -95,11 +130,25 @@
   "keyword": "圍台"
  },
  {
-  "title": "伊拉克全國查禁《GTA 6》！ 販售者每次最高罰3000萬第納爾 - VOCO News",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KTWlQejNfQlRvdzAyaHZRc19Ld1Z2WXF2QU5uNHBONlhGNjJSZmRLdlBxZW11Yl9DWHBxNU9YWlltX3FrLU9EbXVpTmtUQnEtZ19pYks1T1ZHVUJZdFptQ0hVZmxmTHVLUERYUG9Zdy1iWTIwc3Zz?oc=5",
-  "source": "VOCO News",
-  "time": "2026-12-11T21:26:26+08:00",
-  "keyword": "封鎖"
+  "title": "伊朗外長：伊朗已備妥戰爭與外交雙線應對 - www.hkcna.hk",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpbFN2ajZNZjF5R2NFUWdqN29CUEZiRkxPVFZCQXJkOFU4cHlsZGxUbVgxdWd2RnBsdUJSa0UtZHE2LV9OTjA3U2h4cG1qaWFCVTNxcEtBclZramh3SVVERzJDRW54dWhmdDBGb2RKRQ?oc=5",
+  "source": "www.hkcna.hk",
+  "time": "2026-12-11T21:42:00+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "討論牆 | 明道、吳克群赴中出席文聯涉對台統戰 羅文嘉：不該跑去聽訓鼓掌叫好 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlRkY2aUU1MEN3Q0ZuQ0xNOW1NYVhDZkl3SDhHMV80Z2ZVbGRjY0pYdm5YWWNUT013cE5YNGt0SlpvaTNRbnhCS0dRVHA0UURTdzVlcFlxMzJxRzJEQVRsZnFlSm4?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T21:34:17+08:00",
+  "keyword": "統戰"
+ },
+ {
+  "title": "陸委會稱雙城論壇效益有限 蔣萬安反問為何層層設限 | 中華日報 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaU4tdDhITE5xRFJCTmJ4Q0Q5UkxFT092NVIySWpsWjY1bS01Yy1fU3pqRTNaLUJ3QXZ3YlQ3eDBVeUpDSjBPcW1fVTRCTlN6TjYwRzZ3?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T21:22:38+08:00",
+  "keyword": "軍演"
  },
  {
   "title": "台藝人參加大陸文聯大會 綠營鼓噪“撤銷身份” - www.hkcna.hk",
@@ -107,13 +156,6 @@
   "source": "www.hkcna.hk",
   "time": "2026-12-11T21:20:00+08:00",
   "keyword": "國台辦"
- },
- {
-  "title": "台股重挫崩跌2065點！金管會回應了 - 三立新聞",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50QkNyX3l6cVcyOE56bmRwSFNMVm5EOFJRNVRQOFhseXlMMTBMa3VLSmpobExJUEJ1b3RKMTBWYlAxblhKLUg3bzMzNA?oc=5",
-  "source": "三立新聞",
-  "time": "2026-12-11T21:13:02+08:00",
-  "keyword": "圍台"
  },
  {
   "title": "與美戰略脫鉤？加拿大首設對外情報單位 已祕密在多國活動 - 上報",
@@ -124,7 +166,7 @@
  },
  {
   "title": "中共舉國之力介選 學者：已爲未來選舉佈局 - 大紀元",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oZzZZYS1XY0E2VXhxZmkxRTY4THFWZE9vcG55VjlHcndCVDkxcWpvY1ZDVXM2ODNFcWl0R0RKVjYyNkhKYm8yS1l1YjgzX09WZHU3UGMzbDFHcWhHcnpYcklB0gFnQVVfeXFMUE1oTzIxUVpyWThtaWphdmNiNUE0M2djR0JUejU3d3dZZllpbW9BZjBOZ2hiZUpxcURQN05vVjJhRDBoYWcxSjBuRWZLVlBEeVc3TmpscUhJajNjbzZ4UFFJb2NBckdRZw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNaE8yMVFaclk4bWlqYXZjYjVBNDNnY0dCVHo1N3d3WWZZaW1vQWYwTmdoYmVKcXFEUDdOb1YyYUQwaGFnMUowbkVmS1ZQRHlXN05qbHFISWozY282eFBRSW9jQXJHUWfSAWdBVV95cUxQTWhPMjFRWnJZOG1pamF2Y2I1QTQzZ2NHQlR6NTd3d1lmWWltb0FmME5naGJlSnFxRFA3Tm9WMmFEMGhhZzFKMG5FZktWUER5VzdOamxxSElqM2NvNnhQUUlvY0FyR1Fn?oc=5",
   "source": "大紀元",
   "time": "2026-12-11T21:09:00+08:00",
   "keyword": "國台辦"
@@ -171,18 +213,11 @@
   "keyword": "統戰"
  },
  {
-  "title": "陸委會稱雙城論壇效益有限 蔣萬安反問為何層層設限 | 中華日報 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaU4tdDhITE5xRFJCTmJ4Q0Q5UkxFT092NVIySWpsWjY1bS01Yy1fU3pqRTNaLUJ3QXZ3YlQ3eDBVeUpDSjBPcW1fVTRCTlN6TjYwRzZ3?oc=5",
-  "source": "LINE TODAY",
-  "time": "2026-12-11T20:48:56+08:00",
-  "keyword": "軍演"
- },
- {
-  "title": "以道德為名！ 伊拉克查禁《GTA 6》 違規最高罰近2萬美元 - 自由時報",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vSGdadmFzWXJ6WWNrOFR4Zm9qNUctZ0dmMHFvMWVESFdmUGxlNEl3akdIRnBZaGk2VkhwVThDYktKdS1nSkYyQ2w0d0t6cG1yVDIzTHM5YnFHYVlRWWZlRzMzRU0zMmRUbDBn0gFrQVVfeXFMTm9IZ1p2YXNZcnpZY2s4VHhmb2o1Ry1nR2YwcW8xZURIV2ZQbGU0SXdqR0hGcFloaTZWSHBVOENiS0p1LWdKRjJDbDR3S3pwbXJUMjNMczlicUdhWVFZZmVHMzNFTTMyZFRsMGc?oc=5",
-  "source": "自由時報",
-  "time": "2026-12-11T20:43:07+08:00",
-  "keyword": "封鎖"
+  "title": "10億元打造遠洋漁業新戰力！「運讚707」高雄下水台吐深化南太平洋永續合作| 徐炳文 | 地方新聞 - 風傳媒",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83dXBrVXZMSVh3X3RVdml4bGU2RFVMS1FHQm40RGJrdDkxQU5QekdBSE5VeG55NjlRNk9QZ1lvQkVxY1BWdno0b3V5MkNLUQ?oc=5",
+  "source": "風傳媒",
+  "time": "2026-12-11T20:46:00+08:00",
+  "keyword": "圍台"
  },
  {
   "title": "吳克群出席中國文聯大會　邱議瑩質疑50萬元罰鍰嚇阻力，將提出國安修法 - 今傳媒 JNEWS",
@@ -192,25 +227,11 @@
   "keyword": "統戰"
  },
  {
-  "title": "吳克群出席中國文聯大會 邱議瑩質疑50萬元罰鍰嚇阻力，將提出國安修法 - 蕃新聞",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PdFZRX3doVWZtQWQ0bmpYQ0VsQ0JGYjU5WjktcTNYWVYzdklCN1BKdGtWWFZXeGd3eEdyWjZNZkhwdDFfMmF0WGpJejJPNGZieVE?oc=5",
-  "source": "蕃新聞",
-  "time": "2026-12-11T20:39:09+08:00",
-  "keyword": "統戰"
- },
- {
-  "title": "反對黎巴嫩政府解除武裝 真主黨支持者深入非傳統據點示威抗議 | 民視新聞網 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4amppTHkxRWRRQjUzc0JtYkd1LVUxWlF3Qm5URlNYd0dXRlkxQnJ0SXNHVU84bjJvZDJtUUdPSlpYT1lCTGNXS3RFZTc1NXY1eHlOUFFB?oc=5",
+  "title": "「雙城論壇」籲共機別擾台？蔣：越緊張越要溝通 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oYVZJTEpMR19lUHZHdWlORXd3WFAtbDQxQzlSVHVCVGdPT1Ytal95RmhYbVd2WUV0eVdaRXVfZkdfOUFnODlsQWg0Y3JPUDNqNDlwNjZlZUlBUHBKRVJUXzVmczc?oc=5",
   "source": "LINE TODAY",
-  "time": "2026-12-11T20:37:58+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "桃園推出冬季三大旅遊主題路線 結合機場捷運與接駁服務便利暢遊北台灣 - 勢傳媒",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56a2RJeXVWdW4wdDJLTmxhOEMxSTVQTV9DSXprNmQ3RHVydm16OXV6cC1xM0tnbjRqeHNrTk4tWHRDUFh6YXlLZmV6QVdURGdTREE?oc=5",
-  "source": "勢傳媒",
-  "time": "2026-12-11T20:34:11+08:00",
-  "keyword": "圍台"
+  "time": "2026-12-11T20:38:40+08:00",
+  "keyword": "共機"
  },
  {
   "title": "梁傑財遭圍毆身亡！13歲嫌拘留所首度發聲 通話內容曝光 - Yahoo新聞",
@@ -241,7 +262,7 @@
  },
  {
   "title": "馬德涉共諜案50萬交保！律師賴中強：法官欠缺國安危機意識 - 自由時報",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jSDFXQ0xzN1VSOGVheDZaLUgwbW9JeklseU9xNE5jUlFIQmRfVXo5RUNlekNXdnlCRmpwNzNZXzFmLWVPWGNURkNDOFNndDktaGdxR1E4dS1VX3hoMF9qQXhpNkZuSHU2cXNadWl30gFuQVVfeXFMTWNIMVdDTHM3VVI4ZWF4NlotSDBtb0l6SWx5T3E0TmNSUUhCZF9VejlFQ2V6Q1d2eUJGanA3M1lfMWYtZU9YY1RGQ0M4U2d0OS1oZ3FHUTh1LVVfeGgwX2pBeGk2Rm5IdTZxc1p1aXc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQVpDSUg5MUllN2xXU2JzNDBDWEJRQ282M1A3cy1wRThhNEZ6U0dLMFFLcTdjcW42cG12SGNUODBpbW5iTXFEZk1ld1p6cEZobVJzeUotc0F1MWVOT0RBeXAyV1RUdzNi0gFuQVVfeXFMTWNIMVdDTHM3VVI4ZWF4NlotSDBtb0l6SWx5T3E0TmNSUUhCZF9VejlFQ2V6Q1d2eUJGanA3M1lfMWYtZU9YY1RGQ0M4U2d0OS1oZ3FHUTh1LVVfeGgwX2pBeGk2Rm5IdTZxc1p1aXc?oc=5",
   "source": "自由時報",
   "time": "2026-12-11T20:17:33+08:00",
   "keyword": "統戰"
@@ -261,11 +282,11 @@
   "keyword": "制裁"
  },
  {
-  "title": "時論廣場》文化交流也要忠誠審查 藝人何辜（何振盛） - 中時新聞網",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lRFpDOHhZQV9CdTQtdTFDWjItRGJpTVEtTGNwZXRWVFQ0eTVWbWVDZmlGYlVwakxJUkN6V0ZaQnNqSHN3RnNHV1ZQOUJnMHRvdEFXUV9DQ3FTT08yMlJLS2NyZWZNaVk?oc=5",
-  "source": "中時新聞網",
-  "time": "2026-12-11T20:04:38+08:00",
-  "keyword": "統戰"
+  "title": "討論牆 | 美祭新制裁誓言「經濟窒息」伊朗 警告不跟進國家將遭孤立 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04RlNnb19CMVJxVGtMRFplbUd6WjlVdW81d2oyZ3RwbXJaSmhRQ2lpay1pVm1GRE5GNGhtRks5dkZ2VEQ3N2t5WHotZUU5TXd3czlHUFpQanhrbmJtSTJFNXlucmI?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T20:07:42+08:00",
+  "keyword": "制裁"
  },
  {
   "title": "台藝人赴陸任代表惹議 立委提修法反制中共統戰 - 大紀元",
@@ -273,13 +294,6 @@
   "source": "大紀元",
   "time": "2026-12-11T20:04:00+08:00",
   "keyword": "統戰"
- },
- {
-  "title": "玫瑰戰爭大結局｜陳豪割喉慘死 2分鐘無聲弒母演技封神 林夏薇難逃法網 楊茜堯終極反擊 - singtao.ca",
-  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTV95U0xzNFlDOGs2RnN0R1o2SHVNbTZhV2k1WUpIVkNOWHJCaktBNXpBdkx1dlA4NFpNTi1MYVFnYXpoWnBzQ29fbDY3eG5YVmx4RFJTc2JFc2EyMUNSUHN5d2xIaThFRHFVdktEZzNSVmY2VnF1aFhaUGtILW5HRjJIcDlzYWdMQXg2d1pCZldSdFlpMHUwRktMMHZmOWpfYjlUcUpjR0lEaW9DdHdpX2lweVczaTdQMVRHbVRYMUswZ2pNakZmdWJGclhXTVpKV3JsZklldllrckxHMl9tZTBhS0ZKTy1hVTdDYjYwNVhVYlUxNHlMd3lnNzhFSy1iQXRj0gGKAUFVX3lxTFBDQXNRUkNvY2QzSHM1S3lWdHZNZVc5Tmpwb0U5ZmFiTFNtMWR0X3JKY3dvNUZBMXhrRHphb0VXWFd5aU9aYm13SEEwWWZ5UzVYNnE0SEY4emduOVRQdXFycEk3ZkZsa1duNUdUZGY5bUN2M1VpcGVseEhaM0JZNW9jQ25HemgzdkF3UQ?oc=5",
-  "source": "singtao.ca",
-  "time": "2026-12-11T20:03:47+08:00",
-  "keyword": "制裁"
  },
  {
   "title": "臺中就是棒》台中小海盜(白)力退台中擊速王牌收四連勝台中道奇Minor聯手無安打封鎖雲林紅火蟻 - Yahoo運動",
@@ -296,38 +310,17 @@
   "keyword": "封鎖"
  },
  {
-  "title": "男頂流遭爆「祕婚富家千金」已生女 王一博、王鶴棣、張淩赫、檀健次全入猜測名單 - 鏡週刊Mirror Media",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OamtuY0otamxCN2RLVkNqNEIxSWtLclN6RFhHbkVfajdlcjdJNTVvLUZ4VnpBeUtTRzdrVTZ3OFhCNDgyY1pualpSakRha2hDa1BJbUJ3cGZVeWRYeklsa0VLdW4?oc=5",
-  "source": "鏡週刊Mirror Media",
-  "time": "2026-12-11T19:56:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "【愛莉莎莎見「小草挨酸利己主義」發聲 反擊：要利他到什麼地步？】\n愛莉莎莎：讓難民都進台灣嗎？  （#起啵） - Facebook",
-  "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQVDNpRU1oaTNvemJYWV9TcmJ6U0hwQkdqVm1SbTVHTjluazBHMGFONElVRm9uN19udHAxelRRMk1MQ1dGeGQ2MzBQek93c2tkTHZxTjdCY0Vsa0xsY3ZLTE5kTUo2Z0o0QVB5MjBCN2duZXBZX1lWeUxnSC1GQ245dER6UjBNd3FBVGVDQXBsUEpGaW9ZaFVaNE54UzZpRVlQZE12TnhOUmctTTNxS01tMEx4WlMteEF0dHd3T3hQUkRhWVg5M0t1d0Vva1MzZ0VWcXVGdjZVS3VrQ3Q5T01mT1doOHZjYk5jZzRTODhmcFhKV3hnUzRDanNRdzNJa1RTNWJJUllydXFHYzJsSEthQzB6a2VmTU82LWlpc3NCaTF5QjJVZlhkTVlnUUNPUFItdWpqT1pFZ2Fza1VrNEdMeGJuaG5RekZLVlpQWVJUU1VkRnRQN2ZaVGZTTk5GVVhDenYzLXpIcnpnMFN1VUdJYTJud1dFaVhjbE1kVXBhRmNQMi1oaldUSGVGaW9Ma0pGUWZCNGJiOElRMWM0Yk1hTGZraTNKNVZiLU5pbVRVNDh1TGItRnJnZC1TdVBqeEVjcnpBVTluSkQ3OHdjRHNWdmRUaFVvSng5UFFYb2x2Rjhha1ZKRHBObFN2ZGdhbDRiVnYzN3MwZGR5TG50U0ZkVjcwdTNNRXVXSENiUEhsZ1c3bmcyS2FQZ3ZCdEtrdWZDMl9jaXJlYUVrQkRZc1JJNFVrTl9ySGRWWDhKMVFVRQ?oc=5",
-  "source": "Facebook",
-  "time": "2026-12-11T19:48:40+08:00",
-  "keyword": "軍演"
+  "title": "桃園推出冬季三大旅遊主題路線結合機場捷運與接駁服務便利暢遊北台灣- 旅遊新聞 - PChome Online 新聞",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDU0MTR2XzVFRXdYWkROdUItRXJiOW5iRXVzMFZNLUxqdkdlVzY2SlR1S3hhZ2lEQmU3NlBpUmlYYUl0UlJFTXc0X01tTVRzSF91OGIyVlZYU0dPdFVKUDNXdzd0ZWNWakJjS3FxTzJ6d1F3bDhVbWNBYl9IOWhaT0RCeTJPamV3QnAwODZ3?oc=5",
+  "source": "PChome Online 新聞",
+  "time": "2026-12-11T19:56:11+08:00",
+  "keyword": "圍台"
  },
  {
   "title": "THORChain贡献者提交地址筛查提案，允许节点过滤涉及受制裁地址及非法资金的交易 - TradingView",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16YWlKcTdQU2l4N0Q0NVBOY3dUUGdSeTBvbk1aQVZiaVFodEdxY0dLOGg2amhyQTZ3alF3amRKMDNlS0JjSVdKUS1pVTMyNUNPTk1mbmM1ZkwxNWpqQkxoMndYYXloQQ?oc=5",
   "source": "TradingView",
   "time": "2026-12-11T19:40:16+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "梁傑財遭3少年圍毆慘死！川普致電習近平助15名家屬赴美治喪轟嫌有病| 國際 - 三立新聞",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HVDdidnlaTEJZQjk4STRZc2N2a3NOU0JmUlN4VzhFU2FDRWtheUN0cFFlYWY2ZnNOenBxVTAyZV9hdW9TUTF1bg?oc=5",
-  "source": "三立新聞",
-  "time": "2026-12-11T19:40:00+08:00",
-  "keyword": "圍台"
- },
- {
-  "title": "美國管不住輝達 卻要管 ASML？歐洲這次不買單 - 鉅亨網",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85QXlVNEFERU1Pdm8ybXZka2phM1NoUU1PU0lNVDVnZU5CWVphbjlBRHNlb1hxMXBlVU1uaGdnX0ZMOVEySS1yT0hQNUFGM0U?oc=5",
-  "source": "鉅亨網",
-  "time": "2026-12-11T19:31:44+08:00",
   "keyword": "制裁"
  },
  {
@@ -338,24 +331,10 @@
   "keyword": "封鎖"
  },
  {
-  "title": "40個海外港人團體聯署致函白宮 促延長DED計劃(圖) - 社會民生 - - (移動版) - 看中国网",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FUElsTE1Hakt3Rk9NblpDcDh4eW5XRzQwd2swRWVUSXM5Y0VJOEVNUE9aZlVVVl94LTRTVTdzdFhjQkdKR01MTFZxSndPQkdad0F3ZVJYcDlKd1ZfZVpwaTdHUS1yLVdjVW9Z?oc=5",
-  "source": "看中国网",
-  "time": "2026-12-11T19:29:55+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "伊朗能源告急再放國定假日 戰火寒流夾擊全國大停課 | 民視新聞網 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GU2tOTi1zbDl5RDBDOVU3UXZRMDJldWhZckFwcC1fajFKZm93YUI3b0RmUWhyY2cwVUl2OWY1MzQyWGxyUTFfT01kczNDZUU2N2JJeWRR?oc=5",
+  "title": "討論牆 | 川普擬豁免軍購制裁 傳土耳其擬轉售俄製S-400助重返F-35計畫 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZEE4Uk1rZFNxRC13V2F0RDNOOGhGTmJFZGVFWUlNMXZCcUhsaUM0emFkRkhBQzdmNjBtcEhvbDFIVGRKd1Fiak9UUUthWjZqSUU2X082WlZpUW40NDQ0TEl6cFQ?oc=5",
   "source": "LINE TODAY",
-  "time": "2026-12-11T19:27:37+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "英國與南方共同市場貿易談判觸礁 福克蘭群島主權爭議成絆腳石 - 蕃新聞",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KSWhFTzFDQXhPQkZJQ1FTeFRJX3hhZ3ZZV0drd1RYb2laUV9sOTJfMGRnYlpoaHVfdGFqT014ZGs5S1h6WFZKMTh5bmZvTDA0bmc?oc=5",
-  "source": "蕃新聞",
-  "time": "2026-12-11T19:18:10+08:00",
+  "time": "2026-12-11T19:20:45+08:00",
   "keyword": "制裁"
  },
  {
@@ -364,6 +343,13 @@
   "source": "尋夢園聊天室",
   "time": "2026-12-11T19:15:05+08:00",
   "keyword": "圍台"
+ },
+ {
+  "title": "吳克群、明道任台灣代表參加中國文代會 台當局：違例或處罰款 - Now 新聞",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QVzBCcmNPSks3QTh3dlozeUhWbEZ2MkpPV0lwZkFxNDBnR1drT1B6NUZoTW4tNzhiWk13RTVoZDFjTkFTOHJHOG1PaEtRUVhxSENRN3F6Z2toaUZRRzJzcS00bjFGcmJBNFczRA?oc=5",
+  "source": "Now 新聞",
+  "time": "2026-12-11T19:14:46+08:00",
+  "keyword": "國台辦"
  },
  {
   "title": "吳克群、明道任台灣代表參加中國文代會 台當局：違例或處罰款(陳雪沂報道) - Now 新聞",
@@ -377,13 +363,6 @@
   "link": "https://www.cna.com.tw/news/acn/202612110244.aspx",
   "source": "中央社",
   "time": "2026-12-11T19:13:46+08:00"
- },
- {
-  "title": "AI結合後量子密碼 法遵科技競賽登場 18支隊伍角逐智慧稽核創新 - 梅花新聞網",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pQUhaZmlCa21kZTN6enBmUWRlXy1wanQ0elJpWlJfZ3pBLUp2LWViUzh6ZGpfS1NpOTBSLVhybWRmYnNMMGFNelBoTmlXaGZheEdfRmVGM0w?oc=5",
-  "source": "梅花新聞網",
-  "time": "2026-12-11T19:13:00+08:00",
-  "keyword": "圍台"
  },
  {
   "title": "一邊防堵、一邊投資？OpenAI首度插旗中國設立子公司 - 自由財經",
@@ -407,10 +386,24 @@
   "keyword": "封鎖"
  },
  {
-  "title": "吳克群赴中國參加文聯大會 羅文嘉：不該去那聽訓、鼓掌 - Newtalk新聞",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wTGpDNnRtekFvLXZXMG9MaGUtS01DT1oxY002N3JmNFNiVjZUTXJJYzZxc3VoMmpLTDRCMFRpeXE1RWdZV3h1dGVwbGxNd1B2YWUzejROV215V2M?oc=5",
-  "source": "Newtalk新聞",
-  "time": "2026-12-11T19:06:46+08:00",
-  "keyword": "統戰"
+  "title": "綠委出手了！台藝人出席文聯掀統戰爭議 將提修法納「這機制」嚴懲 | 民視新聞網 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43UWNoOEV3bUpFbEs5Z2VSeDZTU0VMVnY1ZDNXN0JkVHhsN19LdlNQQmdteVVDS0JSaGw2RkRuYl9aSjdYQjM0VS1aTGVHdEx4a0pzeWFR?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-11T19:07:06+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "明道、吳克群擔任中國文聯「正式代表」 羅文嘉：不應聽訓鼓掌叫好 - 自由時報",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzaUZFYXM5dEp1TjRTZDV0YXpyMDB5dC1sZjYtTXRHRzBGNDY3UlFUTjMyRFRic0VxejhQTTEtT0hXRnoyczM1eU82dm5HTHJiUDRBUE55Uk10Vk04YWY3THptNUl3V29IVFHSAW9BVV95cUxOYmVSRUJ5Qm1Ld2x3eWU3WjFUbmdiNWhXN3RsY29pM3VVc1F5R3NTcGVVODVxQTlhdUJub0h5QTJJdWVlMUc1SU1FTXBZcjlMSWg3b2tvLVRCZGJNLXZDQUVOYzBTcFFvcUlndzFXSVE?oc=5",
+  "source": "自由時報",
+  "time": "2026-12-11T19:05:27+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "明道、吳克群擔任中國文聯「正式代表」 羅文嘉：不應聽訓鼓掌叫好- 尋夢新聞 - 尋夢園聊天室",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRDdRWF9LTlpyWWpRLTB3Qm43WnhnVHJWMU9scUlFTXpYRE1fTjZvcmRldTdqMGJvbDRqVlRzdlZoU3VfdThqbklWa1pmV2Yyc0FCSFlWUm9MUQ?oc=5",
+  "source": "尋夢園聊天室",
+  "time": "2026-12-11T19:05:27+08:00",
+  "keyword": "國台辦"
  }
 ]
