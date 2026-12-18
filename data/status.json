@@ -2,21 +2,21 @@
   "mnd": {
     "ok": true,
     "message": "共 2075 篇，新版格式 1206 篇，解析失敗 0 篇，最新 2026-12-18",
-    "checked_at": "2026-12-18T21:49:06+08:00"
+    "checked_at": "2026-12-19T06:44:42+08:00"
   },
   "taiex": {
     "ok": true,
     "message": "加權指數 1532 筆，最新 2026-12-18",
-    "checked_at": "2026-12-18T21:49:27+08:00"
+    "checked_at": "2026-12-19T06:45:04+08:00"
   },
   "twd": {
-    "ok": true,
-    "message": "新台幣匯率 1567 筆，最新 2026-12-11",
-    "checked_at": "2026-12-18T21:49:37+08:00"
+    "ok": false,
+    "message": "多次重試仍失敗：https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS",
+    "checked_at": "2026-12-19T06:46:58+08:00"
   },
   "news": {
     "ok": true,
-    "message": "查詢 25 次，失敗 0 次；資料涵蓋至 2026-12-17",
-    "checked_at": "2026-12-18T21:50:22+08:00"
+    "message": "查詢 25 次，失敗 0 次；資料涵蓋至 2026-12-18",
+    "checked_at": "2026-12-19T06:47:42+08:00"
   }
 }
