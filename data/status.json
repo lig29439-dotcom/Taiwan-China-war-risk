@@ -2,21 +2,21 @@
   "mnd": {
     "ok": true,
     "message": "共 2078 篇，新版格式 1209 篇，解析失敗 0 篇，最新 2026-12-21",
-    "checked_at": "2026-12-21T15:17:59+08:00"
+    "checked_at": "2026-12-22T00:51:21+08:00"
   },
   "taiex": {
     "ok": true,
     "message": "加權指數 1533 筆，最新 2026-12-21",
-    "checked_at": "2026-12-21T15:18:21+08:00"
+    "checked_at": "2026-12-22T00:51:43+08:00"
   },
   "twd": {
     "ok": false,
     "message": "多次重試仍失敗：https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS",
-    "checked_at": "2026-12-21T15:20:13+08:00"
+    "checked_at": "2026-12-22T00:53:32+08:00"
   },
   "news": {
     "ok": true,
-    "message": "查詢 25 次，失敗 0 次；資料涵蓋至 2026-12-20",
-    "checked_at": "2026-12-21T15:20:58+08:00"
+    "message": "查詢 25 次，失敗 0 次；資料涵蓋至 2026-12-21",
+    "checked_at": "2026-12-22T00:54:18+08:00"
   }
 }
