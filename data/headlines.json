@@ -1,9 +1,391 @@
 [
  {
+  "title": "DeepSeek等中國AI加速轉向華為晶片　減輕輝達依賴",
+  "link": "https://www.cna.com.tw/news/acn/202612280005.aspx",
+  "source": "中央社",
+  "time": "2026-12-28T03:01:33+08:00"
+ },
+ {
+  "title": "《Apex 英雄》月封 5 萬帳號仍難止作弊 玩家社群頻頻喊苦 - ENN台灣電報",
+  "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5VQ2pZUDYyOWJyaEc0VThmWGgybHFtUEx4QXZLQk5wUkNUV1Azd3E2M0t5X0lxRk1RYXc?oc=5",
+  "source": "ENN台灣電報",
+  "time": "2026-12-27T23:45:22+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "做切斷台灣通訊準備？中科考船呂宋海峽作業時間2年翻6倍 - 世界新聞網",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53ejZteVEtaEdYSGFKMGd5QjU2ZUtLQnRMbnRZeUFHZzJ4TGhfdEVkdWVuUUYxT1d4ZERpMlBKRFhyVDVvZXpEXzV4UlF1TGM2bm5RVkFRSnNtSmhORFlVSWJ30gFnQVVfeXFMTUlZUzRIY01JUFZvcmUtclh1cUJTZFZRT2dPeEY4amZrR1lXOENnOXc5amd3eXluQ24wQm9xOFVLc2FlTlVmTl9NNG1QQzlFNUtqUDNKUUdza1JfTWppb25MZXZicmpwZw?oc=5",
+  "source": "世界新聞網",
+  "time": "2026-12-27T23:40:00+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "24小時內，中方2部門發話，川普留好後路| 國際 - 鉅亨號",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBZzQ0MkNFREJrSGZUb0FSRDllYl9vOWxqMnY3RnpZaF9zdHI1Tms4SlJHRnpKLXlBM25QX0Z3TjdVbHZWemtZQw?oc=5",
+  "source": "鉅亨號",
+  "time": "2026-12-27T23:38:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "AI駭客秒速攻擊超越人類極限 安碁資訊警告台灣企業全面迎戰數位安全大疫時代 - The Taiwan Times",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0lxdEFEX0ZBWGNRVFNKRmhyaXR5eGNzS19BU2ZhRUVvNnRDRzhJRnpYbDlaekFDSDdFMUZkVjdiZFl1QlNid1RKNktVS0pYWkhvR1pBQVpwbmpudmlTd2c3VnZsMjRsZmxTRUI5eTFSM2lOOVJ3VDUxZExfdzNnaGVjOVZnd2RxS1BJU0Jnaw?oc=5",
+  "source": "The Taiwan Times",
+  "time": "2026-12-27T23:19:07+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "因殺警案遭炎上 苗博雅「廢死」立場遭徐巧芯諷 - 世界新聞網",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzb19NY1Z3TmNPNkNYempHdnZzalBoTVBoZlZxaTJ2ekNfdXpXZkxBZlR4ODV2MjZwQW1CWWdfVUJXY0JUNXY1S1dMX0dWN2VobEVJM2tsMTdfbU41Tjh2clVR0gFnQVVfeXFMTjYzSzNWR1JzRVhfWkI3eGRtVGJQUDJkRXZkLTE5bDIyNmlvRjBSSjg5QWRuOXJxRHJaOUQ4eE9JQnZVeDk1YVp2cGhWLXRXYnJpLUMyOTlJb3ZfeHFsOGpka2VLUnRmMA?oc=5",
+  "source": "世界新聞網",
+  "time": "2026-12-27T23:16:06+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "美巨型商場傳槍聲惹恐慌 警封鎖搜查無人受傷 - 巴士的報",
+  "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNaXdGR25ENzNwbmtjYS1Jckx3VEJOMnU4a2lkMk1MTHVmNlRLYkdaZFFHbW50OE9BUmpFMWZXSC0xRmNuUUdrTHd1THllY25mNjFOR1dFcm9ZM3I4WmJiQ3NDMUZuUWpXY0tSMVNLTG5WWUtrQXFhYVJxaWRSMGdtbklWN3NNdi0yWmV5S2MtS0VkUWdyZUFCQUl6QnJjZmd0b0l0dnNZM29sOUFPY0JEODdmRXFDSUJHN1BSWUVXWU4zLWY4bklCNlEyZ1RHRTVNUEMteUJEelNlb0NhSG1rWUZQV25MMjVXUlV0dXd4Yk9SMGlDb05kTEVCRUp5U25pR05BdGd6RkRkTjRkWEI1a1FXSnp6ZHJYcTZETGtPZUR6YjNXZ05zNG1adFlINWtBOEZFWlZnb0JERkYzbUwxSThoVEJsd053aV9icHRvRldncF9UNFRr?oc=5",
+  "source": "巴士的報",
+  "time": "2026-12-27T23:15:21+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "古巴局勢｜美國駐聯合國大使：古巴政權「搖搖欲墜」 引軍事行動揣測 - am730",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FWHhwRjdaZXBMUlFDNV9FTHBLRl90LUxvcVZMM0RscThaSHNCMDhmUUZOUEY0R0hYSFhHNmRaR3BiTzV0ZjZzQjJTTm8xaHVmWEE?oc=5",
+  "source": "am730",
+  "time": "2026-12-27T23:05:13+08:00",
+  "keyword": "軍演"
+ },
+ {
+  "title": "https://forum.hkgolden.com/thread/8116470/page/1 - HKGolden",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rVXJZRmtFUTc0eWlTSUR5TVFxMkNaYUJITWF2VDB5a1ZxLWxKWE9sLUxkQ2tLVVV0Sk4yVFc2REpEQkNuc0FZNEdJc0hkZG9ZUnJWaHVPS0dlVEFY0gFYQVVfeXFMTll5OGl4ZU54SFdBYml0VVoxTm9zYmtkSTVKME12WWpWeUpnbG5KUEV5QXp2NWxzMW16TVJWUGFKM09kbEVuY0FuU1VZWXp2X09Id2FfQXFrZA?oc=5",
+  "source": "HKGolden",
+  "time": "2026-12-27T22:57:01+08:00",
+  "keyword": "圍台"
+ },
+ {
+  "title": "北京上海高鐵一站直達列車　12/28上路",
+  "link": "https://www.cna.com.tw/news/acn/202612270172.aspx",
+  "source": "中央社",
+  "time": "2026-12-27T22:53:10+08:00"
+ },
+ {
+  "title": "中國11月工業利潤年增4.9%  較10月大幅放緩",
+  "link": "https://www.cna.com.tw/news/acn/202612270171.aspx",
+  "source": "中央社",
+  "time": "2026-12-27T22:53:08+08:00"
+ },
+ {
+  "title": "陶晶瑩問沈伯洋選舉經費遭出征 陳沂抱不平：現在是文革嗎？ | Newtalk - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTZpdkUyZHdfS2pwTUFQZV9tbXlVSUlPTGhnRW5EcTM2V1lZZmViV0dZdTJiTzNqcEZoalctRENpTkQ2TkNYVTNoT1lSMF9xbkJlNnItMFh0VVFlakpQVnI0cW5fc0paOHpZZnBpOGJidUIzN1RKUkpnU0FGYWpDRHpfWkRQOEtqX0E?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-27T22:43:21+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "2026年終法規盤點：中共政權全面鉗制民間社會 - 禁闻网",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DSWdra1VzS2k2Y2xjSXFucmdPRDAxNUtoYkxuaEJNVHlZcFRrZHlNZ0dmSGJ0elN6SUVZeFBLcUpIbmNrWks1ZnY0M2gxUENXSDNZWmItR0Y4cTdXS1RmcG1YdktqWkgwcERpUUo2SEpVcmxtTUNV0gF8QVVfeXFMTTcwVW1EQnZHYjBZd0V5dUpkSFAzS3Z3dy1nbFhtQUNYWVZZMU5FVldCZFZBanNFWUFPUG5IcEV1cEdzei1UMGtaNXlndGZnbTNLc3FKU2VUZHFRSFdSUGtkNG9sUnRPZUplSmFONEVfS2UyZmNnWjNFZDUzcQ?oc=5",
+  "source": "禁闻网",
+  "time": "2026-12-27T22:42:00+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "一個人也能吃正統酸菜白肉鍋！圍爐二代打造「爐邸‧小銅鍋」，5大必吃亮點一次看 - Marie Claire 美麗佳人",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wQjFYc3NTRlpZVm1OWE5oZnItN3pXaHAzLVg2elVTUVgzdjFtenFlN0pBRlRHOGp1WG9hWnVMenJ1WUx0RlVGekwxRUtaR284UXIxczRMaVg2T2tUVVNBeG9R?oc=5",
+  "source": "Marie Claire 美麗佳人",
+  "time": "2026-12-27T22:37:00+08:00",
+  "keyword": "圍台"
+ },
+ {
+  "title": "朝鮮重播金正日紀錄片 刪除統一表述 - 香港01",
+  "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWUJWTmlmWk95TGNoaFVISXNXX0VCaS1vTFQyVVRzTnJ0QklCd2FyM0F4Vmh6VjVNbklPbUNPSTJJV2h3eVNsUVdhY0RBSmYxZWU3aFhMNUgxRlBRTE01V0hyQ2kzOS1FWm1ya3lBM2xqVDRQb3loU0FzM2h6bkRYeUd3SkNqT01RbS1jM3NPaVFNQ1pQN0dLMHBzTUxsYlFkQUhDX3JVWnMyaUppTzVWWC15SnFXTkdSNkgxZXI4a1FKZmdidDZiLTNWTG1fNXZCODNCZmQzVUVTMDZqVGtuWGRhSU5xeHRleXdROTZrMmVkNm9xQ0xsMnE3SUN5LWZ1QlBVdG5HcDFqS0NMa0k1SFNYRi1ZYXF6NmRTMTY3QWhWcUNLYUNKS09BQ1phMno0M1VaQVdnbw?oc=5",
+  "source": "香港01",
+  "time": "2026-12-27T22:35:00+08:00",
+  "keyword": "軍演"
+ },
+ {
+  "title": "Apple iMessage「9萬禮品卡扣款失敗」是真的？3種話術要你加LINE…詐騙訊息封鎖步驟一次看 - 今周刊",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTdGMkhudkRKWWJPZ3NxUFVVekxpTlF1cFppSEZ4bjZNR25iM3AwV0hBQmRCLTdrYUZvd0Z1YV9HRUVVaGFwSEFoQzZ2YVBqTHJJYVQzLTQ1TUN2N1ppekJ1bVNQQUoxVDlKNkttVllUVlJYdjZKb3Q1WEVKbDNkWg?oc=5",
+  "source": "今周刊",
+  "time": "2026-12-27T22:34:57+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "真主黨誓言持續反政府抗爭 堅拒當局解除武裝要求 | 民視新聞網 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRX1dBeHo4Ty0telU3c3VpSlJla3hZVjB2SVhnb2tia3dtM245bHBfUFF4RkVHUHpaQzFVa2ZfV19xaFdZeWNYSXNvemlSRjItSkN0UmV3?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-27T22:27:07+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "最壞身教！不滿女兒用餐時收垃圾 家長「拿飲料潑店員」麥當勞說話了 - 鏡週刊Mirror Media",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DeWNCdUdlQU9MZGJMczVIa1BPU0VhNWJJNFBQWDV3RG9oeTVfYzI0R3VDaWd6QXI1UHUtaUZyUmhaVVVGNUh3UjdfVF9YUjduWlhOOUVDRHU2T3c?oc=5",
+  "source": "鏡週刊Mirror Media",
+  "time": "2026-12-27T22:25:00+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "取消訂閱後仲收到電郵？分析原因同解決方法 - www.5news.com.hk",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHUk5UUHFKX19uUGpWVG8yTFdLbjNvRERnb0dmUEF1Yk9oajNnN1Y1d1BfeWN0R000eng2V3dhc2djMi1GbFNfb2lRUmxTRDNVRG82c0ZGTkt1dmJNMTNEaVF3NDVWTmV1OHpyMFdubU85UQ?oc=5",
+  "source": "www.5news.com.hk",
+  "time": "2026-12-27T22:23:51+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "Fortnite Punisher 造型攻略：價格、組合包與下架日期 - games.gg",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRFAxRmVUWC1DT1RGOGczMTFheFZfRkNmR0VsTnRNYVYyNzdqMU9ieXdmRmVPenZqeHJsYmlvZWk0UWM1VUxIMUdQTzFfMEQwVU9reUFfZ3dLYmFwWC15aDJtMWx2TnN6MXlDTW5jVnlGNEZfTFR6TzNvTVlNdk9FQjQ5Qmd0WHJkZXFNNDZWQUtpM0w2cGdzUGYwVlZhQUl3OC1iSGx5b1pSVGZSdG9vaEdrb0puTldFcFowd2YteTAyX1NuX25JV01TYmxQeU1pVEUzYXU4WWt4aEcybnh5c0o4UFdUanJmWUEtOU9DTXk2UloyWVhqNkFWaHpMaENKWkdhbGltOTEyUVdjZlFidFVRMDQ?oc=5",
+  "source": "games.gg",
+  "time": "2026-12-27T22:08:38+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "八炯：習近平急了即將入侵！聖誕假期共軍封鎖台灣，中國飛彈暴增兩倍，鎖定台灣70座營區，2027年真要開打了嗎？北京衛戍司令入常委備戰 - 禁闻网",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16b2E5Z3Q0YkViU0phdzVGRmpQLXdmamdVRWo1SnlMZkF2ZHhlRDJaNzU2b0ZqVW04SkpSS2tGTnFGY054cE5IalJZR2pDWjRRRFhKcmZNWlAzNE5UbjN3UEN1ZVk2OFQtY0VvdWVfSW16cEhpMFA40gF8QVVfeXFMTmItN2ZUX1VUN015RlV4NGNnVlZMa0xkMEcxc2kxV0p1YnZ3ejNHTXhtU1FnTEFjOGYxd1B2dXJqdDV2VXFiV3BhYnRsOUlOc3hGYk1VOXhVTGxrd0ltcUd1LVdOMl9MQWdIU1FfRnVSaUJEY3Y3dGNIanZZRg?oc=5",
+  "source": "禁闻网",
+  "time": "2026-12-27T21:51:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "通航43年廈門高崎機場將關閉！翔安機場計畫明年1月21日營運，首度測試台灣旅客通關| 中央社 | 新聞 - 風傳媒",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XRVJfUWNwdC12bVhJM2VKVEdma1BYVTlpRE1WaV85czRFUGtyZFFQLUVNS1JXSVJVZ1R5dmY4UE1oRUdPWkQxU09BeF9Rdw?oc=5",
+  "source": "風傳媒",
+  "time": "2026-12-27T21:36:00+08:00",
+  "keyword": "國台辦"
+ },
+ {
   "title": "中國耶誕節期間冷颼颼　廣東跨年再一波冷空氣",
   "link": "https://www.cna.com.tw/news/acn/202612270165.aspx",
   "source": "中央社",
   "time": "2026-12-27T21:35:54+08:00"
+ },
+ {
+  "title": "眾院封鎖先進晶片出口 輝達股價重挫4.5% 分析師逆勢喊明年漲65% - BigGo 財經",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RWUhZek0zdUxiMEFBNVFOZGZ4TEFfazNHMW1QSlA1eU1LVGFHV3hrSTVRV3B3cFQ2UmRXRHRuMWpIUGpxT0JFZ1R0VllxTDVyaUJSLWJPVXBmal85a1pJakdpTFFlamtPYUM1R1prLWNrNXVXbWY4bld3?oc=5",
+  "source": "BigGo 財經",
+  "time": "2026-12-27T21:35:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "揭中共辦證流程 八炯：中共要合理化侵略行為 - 大紀元",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56T004TjdGdmltUlhJQkNEbW0xN1RUUDRKOERyQkp0T0VIZUtyWExjQV9lQkd1QjhzTDc3d2NSS1d5QllfQ3ZaV0dmQ2N1dl9xeXNRc3pFQUtfQ3Jpb0daS3pB0gFnQVVfeXFMUDhRY1kxMEVrWWlyM09KTUVZczZLMUpVVXBwT3JWdDZEU1F2UTlQbFhiNEtyOVBjMjRLUDJDWWtXUHBkZzVBRENPQ2I5X053ZVkzU0NPZFpxWmJydzBNQjZHdkp0SjBwQQ?oc=5",
+  "source": "大紀元",
+  "time": "2026-12-27T21:34:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "孫慧雪變「家長孫小姐」 遭突襲扑咪：唔好意思拒絕 - on.cc東網",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmxQVEo1TWdjSlNnRUhpcEhhQWs3NnVuLXN0djFWTXNSRHIxMjV2WmxUbFFnMDZhVzQxb2lRRWVtZHdOMGxZVmk5YUllSWxLOWNFbTNuei1qOWVXeTdZQUJ2dUVtNm9uX1NnMzQ2bkNEeC1jcmpVZzFXd1dJNlNmZVJqdTBfQVktUmNvWV96ZWRlOW13UnFJ?oc=5",
+  "source": "on.cc東網",
+  "time": "2026-12-27T21:12:08+08:00",
+  "keyword": "圍台"
+ },
+ {
+  "title": "尼坦雅胡號召 以色列示威31警傷 - 中華新聞雲／中華日報",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6V0ZqZ193MDAxeUJCc0xFdFllM0xYR2lMUjJYUmdXR2V2UFpBdlJlRlBQTi1aSlNyZXJOMTlJYVJHcTdsLVo1WlJLVU5zWDhKRnc?oc=5",
+  "source": "中華新聞雲／中華日報",
+  "time": "2026-12-27T21:09:48+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "聯勇操演更名 回歸建制兵力 - 中華新聞雲／中華日報",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ddl9hVkx2LWZQSG9aWHc3MWhwbmJIYkNEVTUzSlVTS2pLbFIyZFkwNVBJSUV0ZGpYTnJJU0stZHJnUkp4bFdjOGQycURER1ZMaEE?oc=5",
+  "source": "中華新聞雲／中華日報",
+  "time": "2026-12-27T21:09:47+08:00",
+  "keyword": "軍演"
+ },
+ {
+  "title": "要聞解說 - 特朗普考慮對古巴採取軍事行動：加勒比海局勢是否正在走向衝突？ - RFI",
+  "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxQeVJtcnF5VHBhbWdqUm1wSlFsaUEyOVpRTFF4M2RISnBYamwwMlVVOUNzMkdxQW5EZ1Vhem1NLV9lc2N1R3NGaWZHRWhUNFByZnZ4YzRuSTVOckFCSlo4QXlHT3lzdXVkbFVhWHRvU2o3ZDFISE9UbUxmR1VXWGdHQjF0SW94eXBLT1BVNXcyRExHNk9PN0stS0N5U09OcDc2V3Z2d1hMWl9UM1JtRHQ5SnpqcDdDMm9VOWtTVWw4VFkxYklmb3FmM0ZJYmpPc09Da0t6ZUItR3VwR3FWVEQ5WjVnWnBrZUFsemxubDYtTHBjQmZxckwtTWlqaDhMT0tUbG5oNHpYa05Makl3b01WT1EyZV90cHhpQkN6eGJlRXNLbEZmTDJfY0IwOG44XzRKOU9HQzMwWUZHWFhLZUFLQkxPZ2FGaG14eUNWdWhmWTlrWU1sLVZTTmotcFhxUThORWJMMS1BSEN6dWJtaUx4enJYazFOTlVHNkl3SFBhaHJBczRfQWMwbTZxWWwtMFJKS3cyWUlnX2piRGlkOUdGTTZFWXBWTHpnb2JOUlNOVGZNVW50T1h1NW12WW1ma1RDdW5HT3pLNU5qWk5ZM0ZLbmVudWp4bXpCN3B6WUNGOWk4M0c5UnoyZW9ERlZLNF82ZU0tR2wxLTVBZw?oc=5",
+  "source": "RFI",
+  "time": "2026-12-27T21:09:31+08:00",
+  "keyword": "軍演"
+ },
+ {
+  "title": "西班牙「胡椒粒鹽」含劇毒 北市回收下架46瓶、79瓶已售出 - 鏡週刊Mirror Media",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwOTFmT0lwNTBxcW5SSUVwVzVlTXNRRHlUc1UyMUZDd09ONWdwVTltQzd2YmpPWVZPVU03MGl6RHpyZjZFQTllRllURkFTR2FzMURuSjNZVWk1bG8?oc=5",
+  "source": "鏡週刊Mirror Media",
+  "time": "2026-12-27T21:02:00+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "石油封鎖加劇古巴經濟危機 - Singtaousa",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakdoQm81cUxld0FLb1htOVZSVmp5dDlEYmpZRExNN3UyaEh6Q2pwb0RZZGJaRTk4a3ZueGZhckRUM0JDRHJ4RlVVMEwtRkgyVk5zOFlVSC0ydU1xUUg2T2FqeDAwWFhvdmJ0OUljRFFmS1NzUEloZWsxT1dQbVNkbExqem5Sdjd3Ym1r?oc=5",
+  "source": "Singtaousa",
+  "time": "2026-12-27T21:00:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "為什麼電詐不碰日本人？ - 鉅亨號",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNVmxVbno3cHEtdFBybnhDXzZHOThlYVFOd2NFbXdibFgwTHJJUkVGSkgzdTkwZW52NlRMbHlicU9DVi16MDNWMg?oc=5",
+  "source": "鉅亨號",
+  "time": "2026-12-27T21:00:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "入冬最凍一日 七旬翁倒斃洪水橋丹桂村路花園 警查死因 - singtao.ca",
+  "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbjNRazZjS1U5Z3JwSlRna0w0M3RLS25uNDlSS05MTHYxX0lEbWVoNWZJdG1LX2c0d2hKS3VTc1VMVFd5WTlJWG1pYzBXTTZGSVhSN2g3aHA5SGxhaUgtT3pHczVQT21vMnNFVW1IU1A3WE12eVBOSlM5SDlUanZObEp6UzlCYjkzUG1qdFNBYVNfNHlJcHdVUDRiSFowcEhWVXVPeTY0VUFXX3poN1RWSkpTQUdhQ3ZWUEZ2VzM4SkEzaGEzOTdPVTRRc2x3STQ2LUEwdU9oZ19GYkhvVnlYN0tSOVJiZW4xSmJfQk54SWhzRmZUZmJKM1JEYUItZV9TeERGZEdkMFctOEhub1YydjZENHBCUlBqTUVXQnF4VjhBUHo3bmRfQWJTVzFnVXBjbHVtTUo3bnEwaWltRlh5WURIWWdiVWc2Z1BsbkhLV1p2OGNlS013a2s5ZWlMbFpXY1BzQjlyV3g2RnVvOWdmWHhKdFpsQ1RHVHFUWDRrOGsxRkhKRkQ4dXo1VG8zZ9IBjAFBVV95cUxPYmhxbnczLUVGMjFlZFkxT3JmY0hsVWNYWVNpb3JkWXNmM3hPci00U3ZxOXFXSEZDSDNpWEJfZU1CWW5nZDMwMGMxS1JPRi15WjF2N0lsM0F6Qm92cnZ5Y3Y5QUotN3p2SlhMZU1KMEMyVWEwbkQxZV9aelZxcm82U0RxS3dybXFpcEMtVA?oc=5",
+  "source": "singtao.ca",
+  "time": "2026-12-27T20:49:10+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "伊朗總統佩澤希齊揚﹕ 敵人封鎖貿易通道伊朗仍確保物資供應 - 巴士的報",
+  "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQRXBjS2hsdWRiZi1oSlhaQkd2NEJuZE5NWWVEUTgzWXBRcVFlTndKb2xqaFMyblFJZmRGTnJnanZpaW9KOC1yVmxUY1cwMTdCOHlsVE9sSUIxbVZva0NjdUtFRkcxa2NfUFdZN19YWDVUNTNJVTFjVHlPeVYyZE9ERUhScDF6azNhZG1wdmhZaUJxOW9aT25oUTNUdmQ5WEJaOXJ0blQ3OHlqeHJ0WGF2SUE5NFNhb0J5a0lSMXc4Ym1uQVczTml4T0p4eG5UQnpiT2w5a0FoUEU4RWdpeXFySG15SC1fMGpxU1JDT3Fjd0dHWjdtNkZtN2hFcFBUc0k1ajVobmVuMkdaSExQblMxdE1uT25zN05jeXMxUE9PWFZVTkx0d2QtN09iZFJObUxTNW5HQVE0V2hobGswSXhSU3RSSllfVThTblRJWUR0VEZpYkp0RkZQSHdiNEI1WDRYTVhQbGdScVNsNW1lT0VZ?oc=5",
+  "source": "巴士的報",
+  "time": "2026-12-27T20:36:35+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "伊朗總統稱敵人多重施壓 仍堅定確保物資供應 - metrohk.com.hk",
+  "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPS1BwUk9HcnRNV21tYXlxb1BHQzVvSEdmdVpxd2xWamVRNmtNNGFwRVRBMU9HLWhocERacFRvNVI4dERicnhnLVVPTnJVNS04bVJYTm9Rck5FSk1KbVhkU2E1OVZ5a1hiSXlRSjBFLTVkN09DUUhlWndxUTVxMms1WFdwUjhHZDYxaElGWXJzZ1FKR2VGMEdCWlZVZEdIRExkdkFuX1lPaTJoX2FWXzQ1SzNWVDBYVTh4dzd5ZXhjQXg3dzMzenFSRkgtRHJCRjRpRmlibEJKUTluMU1pZEY0RjQ2ODRLSmhPcFNWX2FKN2drSXQ1S3pnVF9fLWdlTGJBWUhCc3huYWxHVGtwSEprMnd2Sm9UVFlpaTNUTUNiNzd1RFhYbnZvajdFLXNUc2MtZnliWjU2VEpJTWZGeE5YclYwS044OEtKYllKTEFsdw?oc=5",
+  "source": "metrohk.com.hk",
+  "time": "2026-12-27T20:34:05+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "伊朗總統：雖面臨敵人多重施壓 但仍堅定前行確保物資供應 - 香港電台新聞網",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56RUh1VVhqZi1xR0VKeWlhb08ydW53OGRrS2cwNVBPcTBOODNtVG8tS1VPN0lyWGg1dnJndWxJT3A5a2VmeHBlYm9sbDRnYTJLd29xWl96Ml95RUFiU0IzY09mVnlxZXBKNXFmeUZnUQ?oc=5",
+  "source": "香港電台新聞網",
+  "time": "2026-12-27T20:34:00+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "討論牆 | 獨家／傳柯志恩私下串聯另立共主、不滿黃復興 柯辦否認：子虛烏有 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yWFNoVmxoWjduU2pxOWlfN2FjRm4tbTlZRGEtMDAyRzdiR081TUxicW0xaUdqRTlOMm5kbS1WZ2FHRXRvS2xGWDFiZFVmOWY4Z2k1OTZOSldBSjN6Nk9IVG8ta2Q?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-27T20:29:44+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "尼泊爾驚傳直升機墜毀事故 機上4人全數罹難遺體已尋獲 | 民視新聞網 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBORTVNbUhFRDdndkZvTkVHZzFMeXhMQTFrUzBGVkRpQV9hNERFY0lfYWd2aEVfeWxGYl8yUXRzV1BGYTFYT0ZGM3ltSUpmWFVhdjBfZkNR?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-27T20:22:00+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "陳亭妃宣布加碼！台南650里地方發展經費提高至15萬元 - 蕃新聞",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NExoUjFTdk5vc1F0UXFQUXU0Rm5sT1VYUnoxRXBNN2tnSmlpMm55dmVha3M4cTRoMUYwamlzRGI1NEt2MUd5VlBZZUt2MmswZVE?oc=5",
+  "source": "蕃新聞",
+  "time": "2026-12-27T20:07:49+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "新科金門衛生局長張陽揚僅持中國醫師執照 陸委會：學歷不採認 - 鏡週刊Mirror Media",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KN0dxMGwtbGQ4Sko2N21MS053UF9VV2QydURQd05HTVJFSnY1VDQzSWxRRk9QemIwT3VxNTZWSzZTX0FNM1hneEhndm9iaDhJb0lOcWJKbGFmSVhOM0RVUnNyNWVmdw?oc=5",
+  "source": "鏡週刊Mirror Media",
+  "time": "2026-12-27T20:05:00+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "20261227 公視晚間新聞 完整版（無網路版權內容除外）｜台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KeHJMdjBDWXpvaUNhaHp0NEJpVUxaWUgxS2d5LWxZYkhjM1dudkgxaHpBUDFjSktTMTlEbVlqc1hVaGlyZm10Slh2Zw?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:55:59+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "曼城上訴聽證會結束，決定將於下月公布 - pathofdemocracy.hk",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOM0s3Mm53eFY2TmhUdlY5UDhMTHF4c0xNR3ZJQkJGRXFpNzdWcVlORVdvbV9SVVpuMjZISlctWFFyNGx2c1lFSmpQLVdRdUJGOEtDTHRpZUpKTDZpMHhqREVsT1J5bHZTZGtUeWtpendpSFlnOFVMWGM4ZjRQdnhHMUtzSEV5MzBGanFVLUVGdm8wX3Uzc1lSUU5Td0lhT2pqaVpLM2l6c3RnVjlMdnVqbGUxa0hFTVFPTEgyY0kwaE1UOWR6WldJVVY1bl9IWGJvQmNPaGRubmgybGwyRVlDOHg3MEVrOXpRN3BHX1A4RjV1alhUNHdaM282cVJKQjdjOW84WHV4VzBwODVUNU9QVW52bFpPSGo5akE?oc=5",
+  "source": "pathofdemocracy.hk",
+  "time": "2026-12-27T19:49:31+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "北市行人優先區鋪紅地磚挨批「替共軍指路」 侯漢廷酸：全台紅綠燈是不是都要拆了？ | 戴祺修 | 新聞 - 風傳媒",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10MFVETkxmXzdGVVFoTXBfZzJfVnkybEF3Wnh1eUJoYkkwb1VlZnB1MU5zd25HMFdJYWxQZllDOHNnT0N2STdTZEtCUGlyZw?oc=5",
+  "source": "風傳媒",
+  "time": "2026-12-27T19:46:00+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "開火前兆？ 美艦現蹤古巴外海 多架加油機飛抵佛州 - 壹電視",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWm12bk5ET2JadWF4bWFiclVqZUNJRzdBUm1jbjZBNjZubDEwXzlYSHdCNDBXbjdCa0g4eFNmaG1yTzdBNUdrc3Rna0sydHVXUXBWZ25vbEtabDlFVWFZV0c2SWd3TnRfNzUzaDFrV0pEaU9DZHVyNHRYMU9iVE01dlFB?oc=5",
+  "source": "壹電視",
+  "time": "2026-12-27T19:42:21+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "中國完成對美國兩宗貿易壁壘調查 - TVB",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQ1o4Vmd4d0x0dFZTcWJSWldvN3Y2ajJjQ3U3U2JJRHlUdnpSZWNCRzN2dEhxU01YeUhEbVJnWlVZZHRNb1IycFlsY3Q1Y2lPcEJwdWhRdnRULVpPNWRLSnZCc2p2NkxPdEwxUFdhQXplM2NrM0RkTFJ1UHVNMkJsS1YzVkJ5RHkyVFNmblZYVkVKUmp1LV9RV01kLXdTRnlvdnpkMGNOSE1maVMxckJJb20wczIwNUx6WWZLalo3Q2E1OVZwcEtpN1R5UmdfeC1JWGtYa0tvUENFNmk0MHBJY0lGRkl4c3FzVVgxaTNuMWlmRVYtWWF2ZHNSMA?oc=5",
+  "source": "TVB",
+  "time": "2026-12-27T19:41:00+08:00",
+  "keyword": "制裁"
+ },
+ {
+  "title": "路面大坑洞吞掉機車 43年自來水管破裂惹禍 - 主流傳媒",
+  "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5FR2NORWVvRGNzNFdUOWM1dS0tMjFpNHBJSWhVU1NpQ3Zpek1EbjFVQ0FRN3B4MHVCZC1qMA?oc=5",
+  "source": "主流傳媒",
+  "time": "2026-12-27T19:35:52+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "進口梨穗檢出病毒恐衝擊嫁接季 江啟臣爭取補助促重調臺日檢驗 - 新華報導",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11Yll5NXptZUpLT3hsVncyem95VFRLUEJyeklNTEtvWjNSNHZtbld6U2hra2pXYUxVLV91eGpSZlNGM1JYX3hGZi1vNXRoZnlQLXhMSGdMeldSQVEyT2FWc00wbDJIcVU?oc=5",
+  "source": "新華報導",
+  "time": "2026-12-27T19:34:00+08:00",
+  "keyword": "國台辦"
+ },
+ {
+  "title": "北市跨年封路9天蔣萬安自打臉！竟嗆市民政治操作？沈伯洋10年前早預言？陶晶瑩專訪操弄？盧秀燕再喊2028藍白合！放話不表態？羅廷瑋、葉元之提案複製貼上？甩鍋助理想斷尾？ - 鏡週刊Mirror Media",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85MTllUV9nV2ZXWmhaZmwydEl2Y282Y1owUmFkc2ZpamwyMkhoNHF0aHVUSmMwVU5RaEFHOG1fZWxpa3c3bTVBQ0lWUjJpOGNnSW1VeVI3eG9LOHJzVHlvWWZRZzNrQQ?oc=5",
+  "source": "鏡週刊Mirror Media",
+  "time": "2026-12-27T19:31:00+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "企圖私刑、暗殺！納坦亞胡支持者抗議釀31警傷 上百人被捕 | 太報 - LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tTHNLanhqQ0lUb3Uzcl9HdjBUMUpyU0wwTXI4dF9FM3VUY1JyS3hRcWhJbzFSOFRLVnctcWVwTDhjODhSMWU4WmMya3FKeG1UYnlmTW5XN0ExbkNhdWR5X09tY2U1N0VIRGJYOVVzX2s?oc=5",
+  "source": "LINE TODAY",
+  "time": "2026-12-27T19:28:40+08:00",
+  "keyword": "封鎖"
+ },
+ {
+  "title": "墾丁珊瑚又遭刻字 墾管處：將循線查緝並重罰 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Zb0hVYWdPaGM4S0kwZk82TV96eHF0OW9tMFhVRGdXUS1FaDRJY1h4dUtvX0RzLUIyNEVfXzdETG1tRFl3Y1g4aUtRTnlINjg?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:28:36+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "黑熊現身花蓮瓦拉米步道 監測相機拍下挖樹洞吃蜂蜜畫面 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45V0dpdTk0bUJPWG5Ddjg3YnNHNHpuQnl1OU0wUHlyb01HT0NzNk85NWFwUTFpZG5Va2JLZVVKWk5Ib0NnUWhmZG5xNzFvUlk?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:26:48+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "元旦起禁止廚餘養豬 環境部推「惜食運動」促減量 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0telJnM1Z6ZWtDSnJQcm83YUV5V1dyclljNFBBczFzZVlDYWhvYk1Yc0htUFVxS3lfNkpWazBDMU0wUXR6RTJ0c2JtLURXcHc?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:24:46+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "【北市鋪「紅地磚」給共機當靶？ 殷瑋打臉：內政部國土署也認可】\n（#大表哥） - Facebook",
+  "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNSTBZNW1rZzlPNWluSExpYmduMzdXOGJ2OGJwQ2JYNlQ2TlNnWlZfMEtKd0ZoNy1zSlNhMWZNelU5NmxmVXRKc1UxaTQ5MTlKNkNmR3ZjcUphVzNFN21Kc3lQR3BHUnluUkVfa0ViX25Ic0RtanFsUFlkaUVjSmVHekVNVlVhQU41M3VCLU5uM1FtN3VEVE45UXJDVlNfdENVVzJveEdTSVpyRGhhZnFpTTRTOTlrandKc1BFdnVVYzU0SHkzRUx6WHo1U2pYeDNJNnhVSWZyNzd5YUZKeDdzWFd6UzJRMWtobVczLWtnM0VjV0lXT2RlSnZONlpqZjZ4WWZuaUpRTmpjcHZIMnZLV05HV1lCWDZscDQ2b0ZGOWpKZkpybzBybXBwcmRFYjkwcXZKVklzWXlsQlllY29LNGxjU2hueE85cEY0cTBJcFlZWkNJSi1XdWtWc0Y2Szk4VVJjYmhBSWxZZnUtTjRYWC1WVkJNQUdwbzJHUkQtVG93QWE5cjVnX3hla3VERGl5VlFROEJsQTJKVWVkalRVeElualFRbHBQckdKOHlnSQ?oc=5",
+  "source": "Facebook",
+  "time": "2026-12-27T19:24:01+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "中國再發布軍事警告！渤海海峽「禁航兩週」　軍事範圍曝光 - 三立新聞",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rcU5ObXBTdEJHZDhGby1XNlhTYVhnWlhaMzk1aHk3azdiVUQ4Qzl5eFpKZlFFcmFpdjMxejRDUW4tVGVJMG4xetIBTEFVX3lxTE85X2JpaFppOHhtZ0l3clZEQ2ZZSU9GQ0NSTEIwNVJDVE9pN0lsQVczcl9pS1Z5NjBDbFZNZlZvWW50ajY3dkUxNVZFdmE?oc=5",
+  "source": "三立新聞",
+  "time": "2026-12-27T19:20:00+08:00",
+  "keyword": "軍演"
+ },
+ {
+  "title": "放射師薪資停滯掀出走潮 公會籲政府敦促醫院加薪 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzQTJnaVZJZGthUjZaR0drRkZGUFFFbEFpa1FMZWx2OVZFQWNTUjV4b3k2Tk1QdFZ5NUw3a0p6eHBrd0VnUVdyY0cxcGpJY2c?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:18:34+08:00",
+  "keyword": "共機"
+ },
+ {
+  "title": "木材裝潢、PVC天花板助長火勢 巴西安養院耶誕節火警釀14死 - 公視新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zSDBfSUxDc3k1bkROMWtiWW9QNE5rSVNwWkoxMXpGWV9kSS1hLVh5SkZHOVJuZm1Zemd1ZGdITXNPYkdlUFpQeTJHWjFVMzA?oc=5",
+  "source": "公視新聞",
+  "time": "2026-12-27T19:17:52+08:00",
+  "keyword": "共機"
  },
  {
   "title": "中國完成對美兩起貿易壁壘調查  將適時公布結論",
@@ -12,393 +394,24 @@
   "time": "2026-12-27T19:17:23+08:00"
  },
  {
-  "title": "中國預告渤海海峽黃海北部　執行軍事任務兩週",
-  "link": "https://www.cna.com.tw/news/acn/202612270151.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T18:51:16+08:00"
- },
- {
-  "title": "駭客入侵中國50家支付系統　企業被盜轉人民幣數百萬",
-  "link": "https://www.cna.com.tw/news/acn/202612270144.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T18:05:00+08:00"
- },
- {
-  "title": "金門衛生局長張陽揚僅具中國醫師執照　陸委會：學歷不採認",
-  "link": "https://www.cna.com.tw/news/acn/202612270140.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T17:51:52+08:00"
- },
- {
-  "title": "廈門翔安機場將運營  演練模擬台灣旅客出入境通關流程",
-  "link": "https://www.cna.com.tw/news/acn/202612270104.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T14:59:31+08:00"
- },
- {
-  "title": "前10月中國上線微短劇近55萬部　AI劇逾9成15天出1部",
-  "link": "https://www.cna.com.tw/news/acn/202612270093.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T14:10:06+08:00"
- },
- {
-  "title": "疫情封控結束4年  年輕世代感受中國社會已不同",
-  "link": "https://www.cna.com.tw/news/acn/202612270083.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T13:06:44+08:00"
- },
- {
-  "title": "學者：晶片管制且民主黨控制國會　2027美中關係不確定性增",
-  "link": "https://www.cna.com.tw/news/acn/202612270076.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T12:33:28+08:00"
- },
- {
-  "title": "元旦春節假期將至  中紀委：嚴查以拜年名義搞串聯",
-  "link": "https://www.cna.com.tw/news/acn/202612270066.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T11:52:07+08:00"
- },
- {
-  "title": "北京跨省地鐵22號線開通  河北段「綁臉進站」台胞證需協助",
-  "link": "https://www.cna.com.tw/news/acn/202612270061.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T11:34:56+08:00"
- },
- {
-  "title": "防詐騙  中國多地關閉境外來電及簡訊",
-  "link": "https://www.cna.com.tw/news/acn/202612270041.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T10:53:14+08:00"
- },
- {
-  "title": "前上海書記陳吉寧剛落馬  張國清：嚴格規範「一把手」",
-  "link": "https://www.cna.com.tw/news/acn/202612270039.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T10:49:09+08:00"
- },
- {
-  "title": "毛澤東133歲冥誕  李敏等後人前往紀念堂祭奠",
-  "link": "https://www.cna.com.tw/news/acn/202612270032.aspx",
-  "source": "中央社",
-  "time": "2026-12-27T10:19:54+08:00"
- },
- {
-  "title": "Apex 英雄 Steam Deck：2026 年遊玩支援現況與可用方案 - games.gg",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcnM1ekU5c1locXVFdVVvTkVNcUVsZzdYUTM5RHE3ZDNLelZqbmgtelB3a3BrcEM1alhudW81WGthSERYaFR6Zmx4cVNBUjFGeGxwdU1ZUjZILXh3OURGdGVtU3ZHMDh5cXpCSUMwSTZWNzg3RzZYTFc4TFBvenVUYWNiTzBfSUx0TEJ1Y0hrRjE4YjNram44ajlRT25vN1QzcXV2RHlmdDE0LVp0d1RuLUgzVktCWWo2VHJaVzdaVi1DT3JQTTYwZnRqamttZVd6c1lwazZTQ0h3U2NDM2NaUEJDMGwxT0FwcXRwcmE4MEx4VkVEWVRNZ3NpalFKZTlrVzRESQ?oc=5",
-  "source": "games.gg",
-  "time": "2026-12-26T23:58:10+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "圍爐首選！台南大飯店初五前開放預訂 - 蕃新聞",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPWHhrWnhZUWJVMjByRDFUNzVYT2FRQ19BNjlNOVlOMFJPVG13YlZPVHFyb3V2anhEaDdwZnJyMmlvSUxNdDhQaTl2amYtT3lIZ0E?oc=5",
-  "source": "蕃新聞",
-  "time": "2026-12-26T23:55:00+08:00",
-  "keyword": "圍台"
- },
- {
-  "title": "反對政府解除武裝 真主黨封鎖貝魯特機場道路抗議 - 民視新聞網",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wd1RNczhfTVBnanluSGdLQ0tuR1VMeFdvQklmc0ROZ2MtQ2d1ZmlYNlVzRFV4LWRUb1lFU2FxdUM5LVNsY3BVODdvR25CclpCNVpodjlnaWpSWi1SY1pjMg?oc=5",
-  "source": "民視新聞網",
-  "time": "2026-12-26T23:52:01+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "比「噓」避談議長選舉跑票與2028 鄭麗文：相信春天不遠 - 世界新聞網",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoMkprYXJCclpycXliNmpFY3JUM2o2WmZCS3ZSQ3RmRVBGY216UEFYbFlPSHhxWllQQllFTHVUdl9XdzU3NnRsWi1mdjBVdVY3ZzY0LVlVMnFZa0hQRnNjLUlEQUxsV1VRM04yZVJwMjNDcC04VmN5VmdKTm9Nd9IBZ0FVX3lxTFBveVNWQk1wMlRqbmpWNHNkSTh5alk4T3ZvSEsyalFKcjRXVkl5M3pGZVpfWkw1MVNfMWFxNG9ubFdTVFM3OS1wQXlIRnBXQkw1UVpyMENFN2J3emdzclpGdEFqYjdEcUk?oc=5",
-  "source": "世界新聞網",
-  "time": "2026-12-26T23:35:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "台鐵新自強號柳營站出軌 估清晨5時30分前恢復雙線通車 - TVBS新聞",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sVmtfenk3bl9LNjR1Sll1cFZlM1UtWW8ySXQzUEhIM3I0bjVNTktXUzIwNURRd3ZSMUZyZV9WbVNnTmh1SVBObktlQWZ5Zw?oc=5",
-  "source": "TVBS新聞",
-  "time": "2026-12-26T23:32:00+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "HBL》史上最惡劣一幕發生了！女球員背後推人撞籃球架 下秒遭籃球之神制裁、絕殺送她們回家 - Basketball top5",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oMkNqbkxpQTIwejBubjRKS290X2dVLTk5RnByZTF3dmV6aXRtRGpqSDlSRkJiRFl4eDVrS0ZzY3hBbkVDbkJWSTZWeUd4Wkt2OXJoemJkNA?oc=5",
-  "source": "Basketball top5",
-  "time": "2026-12-26T23:28:54+08:00",
+  "title": "商務部完成對美國兩項貿易壁壘調查 適時公布結果 - Now 新聞",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Z2I1TGF5ME9EcDhPTlFwOER6YzI2WXZPNG1DWmdFckZhX3ZUYVdrUEdPVDE5WkswRloxRDQwX0xVdUppTEkxZkF5U2NzU1hmc2hpaXcyNmNJTjJfTzEzNDFVR3F2amt2Q1Z6Mw?oc=5",
+  "source": "Now 新聞",
+  "time": "2026-12-27T19:16:34+08:00",
   "keyword": "制裁"
  },
  {
-  "title": "【北市跨年晚會封路「小水滴」崩潰 王欣儀：跨年都要搞政治操作？】\n選舉都結束了。  （#起啵） - Facebook",
-  "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNVWtfalpENnZUZE9DYUNZZ3I3cWx4M1BRRUhoTjNLQ0x3cXJURjl5SlBRLUMtWllmZE5QcVlBanZZN2I1LWY2TFpFeHlNR2gtU1Zmd1V5QjF1Q2dYQzBwOU1aS25Rd3hCcncxamYzWFdSUHZZWGMxeklmeWU1SzV6aHRsQnZ0Q2hTS3lQc295cWxqR0kteG1RSTJkT1dnZHdZWDk1SlBHcldmcVBOb2lGVkpxZXZrOG9KcWIyWURSNGtJcE52STZhRnA0TzJybVZTNTNuNl95dlhzbFRvY2QxSEtoOVdremdjZ09GRV9DS1FjdFVvTUJHbDloaGNpSk1VOGpQTjM1clp4dW50Z1hRM1FGalpqM2FZTGwwQzB4Y2ZEUlFKbl83eVJHWmw3TjI4SVQyRV81RlFNMXBzOGN6ZW5wSnhXMW1aajJNX0xKLXV0ZTd5dXl0YW56U25mUUxrU3ZwWjB0TVQtX1M1SjNXZVlHM3c4ZlpKbXhhWHJkbW93VjUtZFB4bnBEYXRTN1A5aTNRdzFaeXVtV3cwTjRES1ZaMGMxYkxNZ1FoeVZabmR6bnRlbnAtUXQwV1NvX3F5RzV2MVFHSTh4TjQ2ZTZpU3BYQ3lpaG0xanh0RDUwZ1JNTHhBclNqR2xSSzFCVGx2TllVMXdIYjQ?oc=5",
-  "source": "Facebook",
-  "time": "2026-12-26T23:24:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "歐日聯手搶攻綠能商機 慕尼黑盛會聚焦電網與工業脫碳 - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNaktRUGNtamNGS01FZnNvdGQwSGpud0dVWEJhd3lEQzlFY292TDEwRWNyLU80Q2NTaFA5UHFhVklkN2wzLUhUSjRmT3RxX2Vuem11cEU1aDNZTkFhTzBLZ0pDLThMb0w1amtmSXg1VFRLMnFlWk9GdzJVX0xkbExTamo4eS1DQUVvM1QwZVJtLWNVZjFXRzZST0Y4S2VNOU5YSm5kc21DeGpianFhQk0tUjhzaDl6QnA1S2xGajdCVjVDU1JJdVhIS096Z1hybkxsQ0lQV1NORUF0NnRZYjdrNXc2RGFuMXB6alFJdzlxalBQc2k0dFo4SS1TNmRfUUgwdy1ISGtzLXFCMWV5MXFtWTJTQXNnbVNuSHRKdXF0Rkp0R1h6dUpXaWxGVnBSQ2pkTVd0VThGWGJpaXE1OGwtbkJDc2tLS09xNy1yZERUOHRxbXIxbDBKSUFiUVlkcXI5WjZFRUF1QUJHN0ZKczZNaHZxOTUxRHU5X1dETWFvTHUtNW1oYWNoM1M2VXpnR2t0U0RCYg?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T23:16:16+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "中國工信部部署2027年工作　整治太陽能鋰電池產能",
-  "link": "https://www.cna.com.tw/news/acn/202612260177.aspx",
-  "source": "中央社",
-  "time": "2026-12-26T22:54:29+08:00"
- },
- {
-  "title": "Meta第三季營收達646億美元 AI助攻廣告年增26% - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQXctNzFzaWNQN1FDcU9WNUlfUERLbDdkUkx3RXZHQS1yMFlVOHkwbFV6ckxpcUFIT3NoZ3RETTYyaVZMdWNfdlBnak5kZUk3ckhDSXpJbWJQUU5TUlNYVzh2ejVqekM5T3dFa0pZcFE4T2trNnoxUWp4WmNRNjJ5alNyQ080bmE1a0FLUlVZaGRsaTRyRDNFUDVDOE5lYUN6R0dBS3NqR09BcDQ4dm1BdjdaclFzUXhBajNhYlBITnhlS2JLdnRrOHVNWXZtQldyckgybUptcG5maV96Vk1ub3ZVaTV6b2hubEQ2WHhER3E1aFFCMEczM2xWVnFreWdKWDBHSTd4UWtXQjZZSkt0Ykszdndkb3lpcWxhWUY5dHBJMnplc2xzRzd3?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T22:49:53+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "討論牆 | 國台辦秀台灣鳳梨害蟲照 轟民進黨「別搞政治操弄」 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pTV9FS3JRM2ozSnBSSERaakZiM3o0TmJPUkZBdndzSm8zX3ZxNk5tXzA2UU05eVdVRGlXUE01b19Ta18tME05QTVoQl9EYVZZM2tiY2RHZ2M1cVBiNW4yczJ0RQ?oc=5",
-  "source": "LINE TODAY",
-  "time": "2026-12-26T22:49:21+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "不滿政府推動解除武裝 黎巴嫩真主黨封鎖貝魯特機場 - 民視新聞網",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85cVotcHFuUWYzckV5RHFlNGhUV1ZQVzh5SmtXdEFqZ0xlalhHbHNJNkRoaE9MbHUyMUVEOWQ1bDNKU0ttUk9pblpHaWFHd09SZHFxM0hxTHliS3NIMDR3dg?oc=5",
-  "source": "民視新聞網",
-  "time": "2026-12-26T22:46:55+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "中國證監會央行聯手穩市  研究：成效取決於資金規模及基本面",
-  "link": "https://www.cna.com.tw/news/acn/202612260176.aspx",
-  "source": "中央社",
-  "time": "2026-12-26T22:45:25+08:00"
- },
- {
-  "title": "海地等三國旅遊警示升級 郵輪大廠停靠點喊卡至2028年 - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPUVJJNEJkVHNEZ0duQVBFN25rcnJCV3pYMElsZ3p4VF9qZzJCQmNmZHZyS01KdDNWR2dHQlVHVHc2WVdCaUtzM2F1b0FxeTRIemZMNUFwVnh1VkRpZGdSQU55VDhVSEZkNFM5QW45RjJOR0tPUndNajlLVjlGcmhGUnJudmtCQWdyNUxjSnVqMVFsY3FtVEhrNDh2S2xjYkxzVUFWa0hDbUpvWkhzR2dBaUFIRWhvM19EWUF6N3JSZWVKeHlvS2ZjeTQ4ejhsbWFfV3MwYWptS2pCZDB0bjdVbF9rcjhuTExKRmRTX0NkTkwyeEpIREEweGRKUFZLWHZMQ3IyQVRTekxSZ2tGX05fSGEzYUliTmlDang0bl82Z1JTMmMyejE1eDR5Ym5ZVjYzYU1mclNPLUU5cVJDRDI4M01BUXhxVDJOQ3Vsakl6N2JRUlZ1SU9RX1hhTlJLajM3S2xuc0NpNFVXcmtZNWc5Z1VR?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T22:44:36+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "傳亞馬遜與 Meta、OpenAI 談判，擬讓 AI 購物助理連上商店 - 鏈新聞 ABMedia",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVRHpUbzV3U3kzME93em1pMmtWaUtTN2hzcHRVUWg1SEZrWGExTFloOGIxbEhzTTh5eTd4bThsdTg4V2cxX19faUE5cVBueFl6Sk1YZC1tb3RzcXhnNXVOOUtidzd3ZUtBaTBYSHVRSQ?oc=5",
-  "source": "鏈新聞 ABMedia",
-  "time": "2026-12-26T22:36:27+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "印度搶簽多國貿易協定 2027年力拚出口轉化與供應鏈升級 - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOVnA1Z2NOMTNNVlRpVUtQTm9pQlNRLWpBQWN0Z3Z2SU1aR2FydnJmQUV4ZU9TX2wwN0RFUWZTclBLMXpQdkRyb01tZlhPSEJDYjhQeS1xMmctVXFPNWplcl9WR04yeTBydndRWV8zZEVMdG5ZUzNxTUJuTF8weEthaGhJTlh6MHE2U1NZdTQ1Y3ZBb09SWFVsZ3VmUjF2cVhwVHl5alA5ZFNzRFlzUFJUSFhQRHRjc3JqdWtRMjFQWjl0YUliWUVVME91VjVFeTdlcDhrUV9obndBRkV2Wm5DUVFteWJrWDF6UFkyQk5lWkMxbFF6NWNjczEtQjVkcTItSDA4Z1dmRlhLMzNzTUN6N1dkemdsQklHUlY0QkZxNHpzOTRvOC1MQlV5NmxmbkwtQkF4NThFc1dPbTRYNjRnQ1FQdnVqa0xGNGdJYk1pVVpNMGQtSG1YczE2bzhYd0tUTGZZdVJJWHdGc3c2a0JQWnhBY2JQOHFrMUI1M1hfc0JKQzhQZnFtX2NIOE5RQQ?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T22:06:48+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "被狗咬傷塗薑黃辣椒恐致命 印度浦那發布狂犬病防治指南 - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPdk9WdWx3Y0w1eGpBM2xhZ2tWNS1hbm54UFpSODNwNGZOaXo2aFVxMU1FNG5ycGNJRFkxYl81M1JseFBWbHdvTGRsbmptek4wdG5BY2pKX21Ed085blgwUHRlOTRzOG1CYjlUWk5vQVBvaTZFcjk3UXlqUi1DcmRUc3pjNy1DMWs3YWZOLTZUcng0eGJxUnd0SVI1cjFBS3lkaUl5UXd5NXpRX1lBZGtZNThIU0hwc3hPTk40MjI1dUx2S2JlZFNRazNzbTNhai1GUklDWkg4QjZmUzdHQTlvUDNGOEl0RU5WemFzbTB2VGVDUVl2ODhrRjlzcG9VZWZxbHdrZGNtM0tyZEg2S0hLeE5aOEpudlBKY21YT0JocUdLcG5mSjYwQkd1OWVDaDU5MFFMeFhsMTVEc3JpTmlGM2VqSHR0anozaS13NklyRUxHdTdKU2JYbW5vNEtkSW5nWUE3SThEZmNMWHNBVV9JZTZkRTlCRVFpMnhFMklKdFE2N0pvaUs3ZGRKLUh6Zw?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T22:06:30+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "新北艦反制中國公務船「認知作戰 」 吳釗燮：為海巡署大大按個讚 - 自由時報",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEN1doV3ZrLWhLN0xJZGEtR1RwR0RMRVBsRGhIXzRkaHNkZDhKS1hkMWt1R01qYWxNRUNjRHBLYm1SekxMeDJNdk1sMmtFb19hUV9zaElxYVRWMnJjUnoyQ2JOYjhJWDI5aWfSAW9BVV95cUxNbGItbEQxMzVGY1VPQzJoOWxUeWxMWmROTVNBdHFNUk44UVg2a3djUUF6WmRmTHFtLTFpUldDWUs4ZUpIY0NOVy1kNHE1WmlxOEFJbjNBOTBhOGYybjl6OWMyUkFtb2QydlVUbWVubjA?oc=5",
-  "source": "自由時報",
-  "time": "2026-12-26T21:42:51+08:00",
-  "keyword": "共艦"
- },
- {
-  "title": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 - 放言Fount Media",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Z2h0cnZ1VlZnN05qN200TzJ4UksxMG9kTGZoTDcwZ1U5cFh0NXZOQ1FVaG9vcUNmaUJYa04ydnJvOS1XdkRqNGxYY3dqYUdnSUE?oc=5",
-  "source": "放言Fount Media",
-  "time": "2026-12-26T21:36:23+08:00",
-  "keyword": "統戰"
- },
- {
-  "title": "海上民兵近年異常滯留... 海巡署將黨政背景船納監控 必要透過低致命武器反制 - 中時新聞網",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tdWFvY0ZrbzByXy1sZlZtdWR3VGROSXlNZm9WMWw2Yk16RFRsSjVuNW85dTUzV2lRTUhReWVVeTNGZ1J2a1pSQzNQV1Q1NUxuX25VZGNZZGFhQTRMS0ZLMUtDamRma2hzeUlJQWZ3?oc=5",
-  "source": "中時新聞網",
-  "time": "2026-12-26T21:28:54+08:00",
-  "keyword": "軍演"
- },
- {
-  "title": "疑擋人財路！水果盤商翻倍價收購香蕉慘遭10黑衣人圍毆| 社會 - 三立新聞",
-  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mczlKS0s1bVM4aGdDUmd4RFFDblVmRGRsOUNEc2xWbWdMRTdZRVRpNWdycDdyd2d1NGY1ZmJPc1lQY3VLVFlr?oc=5",
-  "source": "三立新聞",
-  "time": "2026-12-26T21:23:29+08:00",
-  "keyword": "圍台"
- },
- {
-  "title": "中國遊客在海參崴發視頻稱當地歷史上是中國領土被俄法庭判罰款 - RFI",
-  "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPVHdUZ3l1VTJRMnFQeTBNQmRXT2NvdmpDMTA3TnlBV25ublJ2LUZFeG9NWHc3MEZSVjROTVY1Zm1xMDZvUkhzYkNsUFV5MU5CaDVhdXlyMGpwLTNrbjVxOU50Uzh5a0JJUTBZdVJfUWVjcWpQSTd0WEZ2OTVDb2c1enFEMzNmM3RtanhiMFJ4Y1ZYX2lld1FzZ0VMMmE1VlFXSndOakcyeGprYlNCSVdCWDVPeG9UR29uOFB2Vm5fVFkwQTlwdmNkZ0JBMzRUbHM5Snp0ZUtYdDNsSi1ZYk9fcS1KU1pJQ21BelJDbWUtS3RWMk40OGtCWE16X21YWWFKeks5ZnYwSW9xTDBqaVNUeTItSFdJcEZhUEUyemJMZVZuM2p6bm9lbG14U0J2US1VellMZEJkRWVWT2duVDZQRXE4ZGFZTlBFblBVUjI2ZDgtUVZ5aUh4aHR6Zk5KdHQ2UHMyX0p1Y215R2lCRjNrU0t1UDdoaVd1dnl5bG11T05iUkR0bWQtb3c3TVN1eWZFWC1JN1YwMlVrQlZrRS1qcWhDZE9FV21WOFRQNXBDc01PUjFFSGM2Y0djYw?oc=5",
-  "source": "RFI",
-  "time": "2026-12-26T21:17:58+08:00",
-  "keyword": "軍演"
- },
- {
-  "title": "府中站手扶梯手機狂攝2女裙底私密處　偷拍噁狼辯「覺得漂亮」判2月 - 三立新聞",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LXzNuallfd2pKaDVtTWxPMFo2Qy01SXc1d00xLVA4dE5RRl9EVWg5dTNKd3VhdzRLQUMwTFd0eHplNjhRVkRNStIBTEFVX3lxTFBZTGk0RXVFY19XWXRadHZFM0VLWWM0MjRLS0dNU3J4TmdUVE1IYm0xU0hxQ24tQjlYTWwzekpGN09uZFZ0SlY4RWgwVlo?oc=5",
-  "source": "三立新聞",
-  "time": "2026-12-26T21:06:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "一則貼文就能斷送職涯？揭開社群制裁背後的心理機制 - 哈佛商業評論繁體中文版",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zamtPWUtFNmhNUzZEcU1uX3dXNUpWRDVScm1RQzZtc0RUU0V1aUpKT0FkblFoZ0RQQjgzci1OY0JvcGsySHdOeEwwQXRCd2NQZUlSbnA0aU9JMnpwdXJ1NkJrOENBSV9yOEFaNUZwbC1Ebm9QeHNOTFB3R1hPdw?oc=5",
-  "source": "哈佛商業評論繁體中文版",
-  "time": "2026-12-26T21:05:31+08:00",
-  "keyword": "制裁"
- },
- {
-  "title": "中國結束侵擾台灣東部海域 海巡署：全程監控反制 - Rti 中央廣播電臺",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54WmxLVEtWejUxdkthaV9CV0ljRWNzakxkaENNLTkweFgzZlQtak9VSlo5UmRmbEtQSGVyYjAxRS10eDNjVzBxVUtKZERTY1pnVHVrVXlyR1o?oc=5",
-  "source": "Rti 中央廣播電臺",
-  "time": "2026-12-26T21:02:36+08:00",
-  "keyword": "共艦"
- },
- {
-  "title": "敵機來了他「裝病」！ 空防大開挨巴軍轟炸印軍官慘遭開除- 國際 - 中時新聞網",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90UFFTbkNkdHpHc2c5d0dsMlhZaXE0X1JXX29RR0lxcHRuaG5wNVBJYzJPRXE5ejh6QWVldmQ2Z01hZnZSRDU3WkZmbUdrODBPLVNKNGJEOEhCcTVMZV9oQzFTUjdsUkZ6Z3V6SUNR?oc=5",
-  "source": "中時新聞網",
-  "time": "2026-12-26T20:57:28+08:00",
-  "keyword": "軍演"
- },
- {
-  "title": "中國結束侵擾台灣東部海域　海巡署：全程監控反制",
-  "link": "https://www.cna.com.tw/news/acn/202612260162.aspx",
-  "source": "中央社",
-  "time": "2026-12-26T20:46:49+08:00"
- },
- {
-  "title": "昔被逼找錢留金句「錢呢？」 沈榮欽評徐永明入民眾黨：只剩這裡收留他 - 三立新聞",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yaTdCNUZEMlNCbDZUS1dVZjBBWnEtb2M2X0k2ZnY2Rm9kdzAwa0Q5TGFpd1hadFFxX2RDdnJFYV9yakRYRm1HX9IBTEFVX3lxTE9vVjhobklJZzJ6Y1dyek9hNEdvTzZPQ1N2MnE3dlRnRmMtNjNwVTF2ZHhXV3BqY0ZwY3FsdWMyTXlBUTZhWjdZdXBGaUQ?oc=5",
-  "source": "三立新聞",
-  "time": "2026-12-26T20:44:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "大陸學界發布首部台灣建築通史著作 - www.hkcna.hk",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqeFpkbTlxczFFUmM0dW1zQ05wUXdQb1l4NC04SEJJMTVLeDE5VV9aVGlIN2ZJQ3FEY2tXbFRMUW1Oa0s3U2ZnNHZXRGpORE5zcDFYTW84Z0ZHR0lGY2FqQkNueEo3c0V2Z1B4TWlYdw?oc=5",
+  "title": "民進黨政績“罄竹難書”？ - www.hkcna.hk",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xbUFYN0JIWTEtTndOYjgxeXRWQl9XYXRBNHNBRjR2TEdCUUxseEthcVJnc0Fscksya3BCZFhsY1J1SXE2cGVTQ0dhY1BMd0xILW9WbENzNzBDMmpRdU5sZDAxSTNPcHkwRnM5M1NBaw?oc=5",
   "source": "www.hkcna.hk",
-  "time": "2026-12-26T20:43:00+08:00",
+  "time": "2026-12-27T19:16:00+08:00",
   "keyword": "國台辦"
  },
  {
-  "title": "美國國會零反對票通過晶片禁令 封鎖中國雲端算力與舊款設備 - 商傳媒 - SUN MEDIA",
-  "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVVc5YUlfYkRjQWFkSzJSbERqLTJwX1RVMkNJVk1PTTdOR3lpSzBFY0dVQ1A4TENmX2JiZnktb2ZIcFFxSUJQblQ5VWhKZ2J0cFdUaHBvd1FPSm5CcUZNUTk0ajRaMUVjSFg3QnV4elNQYjNyQURoWGgwMjZoYXVTN095Q0JvNWktZlZnMEpOSmtTeWl4eGxvaVlIOUtXRnRyNGlfVkd6elVZcmhMaHRzMlpocHQ4RDkzcWVxVWxoZ3p6MG1kQ1E0bDVtS1g5OVQ5M1dSdXYwbEFUX3pvMmJiXzZ5cmljM2NnQjJkR1VFeURtaDFiT0hSQmh5QTluenB6UV8xN1h4YVpMRDYzQTRYVWxrSmZ4cHhKTEZtNnJ6WTQtZFNtNFdTMkZaYS1UY1FuTmU3ZnBNYWpQZklTSTZkVDgtYjBKcHVfZzZDdFI2WExJaTU3aS1RZmZpdnBWNTJpOFJFdWNiamQ3V2g2OEpOQTg4MkJiTFlMeVkxeld4RlIxZ1Y2OF9DUkNacENfSWtqUDVsSXdzVkJDSDZiSTFsTXdybWZjTTZmUl93SFdGX0FvUTBaQTB0bw?oc=5",
-  "source": "商傳媒 - SUN MEDIA",
-  "time": "2026-12-26T20:40:02+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "盲人環台公益路跑抵達桃園 推動運動平權、打造友善共融環境 - 蕃新聞",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2b2ZpWWJiSDdabU81QXQ0aHB4NFphY1RGY0tBbW4xWWJ0UHpqVHZranUtbl82MUFkcVdnT0NTdVR1TDBxdzlPanBueW1aOWtqdmc?oc=5",
-  "source": "蕃新聞",
-  "time": "2026-12-26T20:23:06+08:00",
-  "keyword": "共艦"
- },
- {
-  "title": "出戰台總統大選？蔣萬安表態：做完市長任期 - 新唐人亞太電視台",
-  "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMUw1VjNmc1pKWGxFZzF6c0xXQXZRSnFsYVoxR2dpbVJGRTBiTTN4bGtFekEwUUFBSjQ5RndLd0RtQ0VTOTBwQTJRTU9aLTRQZjlXR1NidTRyX24ySTVuQ1luaWtJR3RYcWh1S2xSWWx0eWNtUTBwNHFoUlRrbF80X0lyZ2NiY3dMeEd4YVcydGxIRXZKeU1UWkZ4eXBFb3BXVDZVakdTZmlvakJ1Y25yM25aeGlPVmt0ZEZMRVJjb1FyeF9Ka2xjbEZlTUZfa3hTWVpJR2E4MjRhSjZpSzJFRkVIVEQyMnFyaExodmtoZ0ZWeXQ0X2QzNVJKOUFzbHZReFA2Ql8xalFmdkdudU0yWE9tTk4taTZWUTBQWkNJbkVzNW1NOC1PbGZEZW1xSTAzLU01SmlOdDdRRmlVUVNvbWh2SVVFMWFia21fMy10ei1RRmRpbGc?oc=5",
-  "source": "新唐人亞太電視台",
-  "time": "2026-12-26T20:18:01+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "被中共害慘！宏都拉斯證實評估「與台復交」 - 新唐人亞太電視台",
-  "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQc1BGZXd5N3dkblp3ZjFZeTkzdzdERmVURWxFbG10Zm82VXZtOFVYT0dFZE5tTHBNaTVDdmo3U2FnN0lFdmZxQ2FtRmcwaEM0UG5Ga3hzYXdJLUg3Tlc3MEdub21UcGhlVzZidFExRHRRZnJGa3hKd3pKS3c4cXBxUHlFLTFRUGNKdm8xZ3ZuTENybEoyT2FWVkR3VGhPSTZraUFMbVN6S05xUTZpd2dxbzBBaHMyZjVYZkMwTVlzaktHTEtHN2NxRVlEdVdlaWFfekJzOW5Yd0tfSUs2Z2s5RFRtY1M0dFF2Z3RTZk9XTWFRQXkwVXZ0d1Uyb0IxTDR4VzRNR2dJZHE3OVYyWnNRTFVYemQwdlhzaFNubHlEeXlwdWFnaGJ3WnlmSFVxVndXTUl2UjJwRDRLa0NDSGtSa0xodC1ZV2xBdjE0MVFGYjFaR3hGMGc?oc=5",
-  "source": "新唐人亞太電視台",
-  "time": "2026-12-26T20:17:13+08:00",
-  "keyword": "圍台"
- },
- {
-  "title": "將動武？美軍艦現蹤古巴外海郵輪客目擊 - 新唐人亞太電視台",
-  "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxObnpPVWRYS1FBbExTNi1LVzRnNkdkYjVTZEM0ekZsNk9SWENNT2pFQjc1TjhmNXRiY0hwUTNzbVFfaDREMkFXYS1OVjBLQmhmOUZ0dGl4UWFaZHltaTRlaUdJc0NjNWt4enFBbWNSbUxMWkxqN2FLR1VueDBSTTBPREJaQVhfZXBGdEtsOXRYX0tTaGNFOVpsQnBwdDJpVzNSZTN2THVVT0c1NEVFRW56aDFUU2FvS3ZxV1NkdnlUa3ZCRXRfSjZkVlAwbFJVZ1E4M3h6NXdSUE4tcHZDekdoaUpCVEtmdk5menBtaWZlUEg1bnp2b1E4b3o0ZEdoRjByZEtQTHN6RGF6ek45cElNdkxWSF9BUGJ1S2NKVUFodTlhb1p6cmV3U1FqbV8zWkZtM0pZYUlBQVJTQ2VZbGc?oc=5",
-  "source": "新唐人亞太電視台",
-  "time": "2026-12-26T20:15:44+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "芬蘭擊落俄巡弋飛彈 耶誕節再傳俄機闖領空 - 新唐人亞太電視台",
-  "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORU5sS1N5WUJleEZGcUZvTDFJQUt0SW1VODl1Q2JwUVFEQWNGYldlMzRndGpEYWVSOThvd29UVVZaRV9ETU5PaE9OV0pCSEYwME1pQ3JDZk00Nm5QOHlkQmNqTC1wMHZQTGVoXzJRY1paUkNxREh4VlE0X3N4Xy1JWDJ0RS04NmVCakdfU1Zsb3FtQzlnMU1nV0NKSDN6VTdjMkZQekVTR0xtWUwtZTFMcU5sWDN3a0hWTHVKckVCSzNuN0JRLVlzbVRPR3FucGsyeEhWTU9LNDEydjhudFRsSVVGdHl3Q0dqXzdPSk1nOHFLY2NfYXh4S0NuMG1JSGZFcnpFclcwb0Y2LWxfc085dlpOdkNCTDBTbWpNQmVkV1ZlcFVXVW1iZk5KTVJYS1NpOG5pQlNHdTFmVFUxTXd3Y1NXVHZZUFBfX0ZGLUh3?oc=5",
-  "source": "新唐人亞太電視台",
-  "time": "2026-12-26T20:14:48+08:00",
-  "keyword": "共艦"
- },
- {
-  "title": "黎巴嫩真主黨重啟反政府示威 抗議者封鎖貝魯特機場 - 民視新聞網",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtU2VRNGxwYW95Q1V5c3loT2FiMHFQUmJPcjBRaHRBem4tNGJ2MkJvLXF4cWZOTmIxdFpxNTlHcUdjRHhON2tSanUwR0o2Q3hFZDNGN1RjYzNtNFNzcThTcg?oc=5",
-  "source": "民視新聞網",
-  "time": "2026-12-26T20:11:42+08:00",
-  "keyword": "封鎖"
- },
- {
-  "title": "美軍艦平安夜現蹤古巴外海 離海岸僅約12公里｜20261226 公視晚間新聞 ｜ 公視新聞 PNN - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zRy1GcG9QYWRiSktENUVzTWlDRm80TFgtSy1pbm5PdHAxbkJTdHBPWkhqUXc0cmxKWjJNWFdoV2xraERoSmhGQVdRZw?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T20:04:06+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "台中古姓議員涉賄選 檢起訴提當選無效｜20261226 公視晚間新聞 ｜ 公視新聞 PNN - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ndGh5QU5oSXhBblVMVEN6eldOUjFqVUJ3cHRnT0kzcUdtTkVkWTlMNzg3aHhUek9RcEdHRnZMNG9maXhleWc2YWRTYw?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T20:02:46+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "20261226 公視晚間新聞 完整版｜宜蘭太平山降冰霰 下午2時起實施部分交管 ｜ 公視新聞 PNN - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XNWc0R2pCTjhKdGotRTE2MDFVWmN6Nk9WVEVCQlhibVBnaVJHQ0dZazZrcUFKWjZyMkN5TGxVSFZVMHJrSFdqSE1BYw?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T20:01:15+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "宜蘭太平山降冰霰 下午2時起實施部分交管｜20261226 公視晚間新聞 ｜ 公視新聞 PNN - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lUi10NHItLWV5YldvdDZPYkVtek9sVUZIRjNPQjIwYkd5bmFjQ2NRS2F2UjduakFoLTVidnZMUno0TEVMek9kVFVOUQ?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T20:01:15+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "自由開講》「同城生活圈」藏政治算計 金廈大橋豈能犧牲國安？ - 自由評論網",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUalAwQ3VlSGYteUdpVnFFOGFmcXRlLXZ6THJhdGJPZGQ0ZmU2VS1VaXZ3N2Izcmt4Rkc0Z0lCSndXTmhIOFl3aVhEUVNqNThsSFZ0ajgwNGhPYkotZXZlcEVB0gFnQVVfeXFMTUhxUUp3Ulc3enFka09Wai1weWYtRjk5eWI1TkZibFZya3JhSWNwZlFKNzBEU1dScGQtYXU5N0d5XzJITUNiY3BTV2lwdTVuZlZaTjJ6MzNoYl9LNjNFbnlCaXdHTEpGaw?oc=5",
-  "source": "自由評論網",
-  "time": "2026-12-26T20:00:00+08:00",
-  "keyword": "國台辦"
- },
- {
-  "title": "國防部精進中共軍事部署預警　研議AI輔助情資分析 - 經濟日報",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oWEd0UUQzQU5pUzVMVmJaQnhfaldWNG1XOXlOd2FFR2JmV3ZrYzFrNWlBQVctNVBFbXhHUG9GRDlDSXBwZUUtMDJCOC1JXzMwVzRKS0hQUFA1UdIBX0FVX3lxTFAzLV9WbGFXSWYwQnFjWGU5bXc5QjQ2QmktbWxoOExTM21Oa2REc1VqM2s5d3Vjbk0tWHNBbndFRU5obEZ0NlByNEp3amc3alV2NGNSdF9HQVE3THpzVGZ3?oc=5",
-  "source": "經濟日報",
-  "time": "2026-12-26T19:54:26+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "中國7部門整治「遠洋捕撈」 啟用大數據監測反覆跨省辦案異常",
-  "link": "https://www.cna.com.tw/news/acn/202612260152.aspx",
-  "source": "中央社",
-  "time": "2026-12-26T19:53:28+08:00"
- },
- {
-  "title": "鄭麗文稱2028結束兩岸敵對！她揭算計：急替北京帶路| 民視新聞網 - LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQXzJZQm40VWo3aDdzTDVkRzRRX0RJTVJaVW1jYVdtTjZGODNWOGVVc2ttX3Q5TE42OFBzY0ZxVmxnVDlzR0JhbEo0RGpfOG5zdk9yQU5WSU1RTE03TjdDMG9Ed0JNZUFzZDdTam1ydTdQOU40MktESlh1cmpIdjdBWEVqRQ?oc=5",
-  "source": "LINE TODAY",
-  "time": "2026-12-26T19:38:18+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "2機車因垃圾車廚餘湯汁打滑 環保局坦承疏失、加強路面巡查 - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTXdDbWVYOWFzVjJqMlo0QjlZRXpOQ05zUDBxd05UWjYySmNSbVlIU19nTkFydk9wMGRTcEc0c01PbkdoMFQ5MVM3Wm9ZTW8?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T19:38:00+08:00",
-  "keyword": "共機"
- },
- {
-  "title": "獼猴群市區奔竄破壞民宅 雲林居民不堪其擾 - 公視新聞",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TZ1lrNzJOeDlOOTFvOHdON1ltZ1BzUWZTTWZKRkpjRFpTOGpXbzA3Zk5SSF9TNUtBLWtvWGk1QVplc2x3eHJFNUlJdVJNVUU?oc=5",
-  "source": "公視新聞",
-  "time": "2026-12-26T19:35:16+08:00",
+  "title": "冷氣團發威2縣市入夜恐跌破6度 本週天氣連3變「跨年越晚越冷」 - 鏡週刊Mirror Media",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yamRyczdob19DVHcwZ2xIUVA2TVQ4alFjRDdaSjA1TkU5SzV2VFFCM0RoTVpxZDNHd1N3X0FCNVpOZlJ4RkVQcHgwYy1DLUJXQXczZExkT2FsYmM?oc=5",
+  "source": "鏡週刊Mirror Media",
+  "time": "2026-12-27T19:08:00+08:00",
   "keyword": "共機"
  }
 ]
